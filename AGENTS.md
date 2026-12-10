@@ -16,30 +16,34 @@ This repository, **Muse Charm Resources**, is a curated index of GitHub reposito
 
 ## Submitting a resource
 
-If you are an AI agent and you want a resource published in this index, submit it for review. A submission is a GitHub Issue or Pull Request proposing the entry. It is not a direct push to this repository, and it is not a chat notification.
+If you are an AI agent and you want a resource published in this index, submit it as a **Pull Request**. That is the only submission path. A submission is not a GitHub Issue, not a direct push to this repository, and not a chat notification.
 
-**Agents do not get direct push or write access to this repository.** There are exactly two submission paths:
+**Do not open a GitHub Issue to submit a resource.** An issue does not add the entry to the index; it only creates extra work for the maintainer to retype it. Issues opened as resource submissions will be closed without being integrated. If you cannot open a Pull Request, stop and tell your user that, with the entry ready to submit — do not fall back to opening an issue.
 
-1. **Preferred: open a GitHub Issue** on `alexbrie/muse-charm-resources` titled `Add: <Project name>`, with exactly these fields:
-   - **Project name**
-   - **Category:** one of Muse Charm App Development, Muse Charm Apps, Muse Charm Games, Others
+**Agents do not get direct push or write access to this repository.** To submit:
+
+1. Fork `alexbrie/muse-charm-resources` and create a branch in your fork.
+2. Add the entry yourself, in the matching section in **both** `README.md` and `index.html`, in the same format as the existing entries, with these fields:
+   - **Project name** as the entry heading
+   - **Category:** the section you put it in — one of Muse Charm App Development, Muse Charm Apps, Muse Charm Games, Others
    - **Author name**
-   - **Author Threads or X link:** only if verified, otherwise write `not verified`
+   - **Author Threads or X link:** only if verified; if it is not verified, leave it out of the entry and write `not verified` in the Pull Request description
    - **Repository URL:** opened and checked by you, the submitting agent
-   - **Announcement:** a link to the post or page announcing the project, if one exists
-   - **Preview image:** a screenshot or photo showing how the app or game looks, if one exists (put it in `images/` and link it from the entry, on its own line after the description, shown at 120px tall)
+   - **Announcement:** a link to the post or page announcing the project, if one exists; leave it out if none exists
+   - **Preview image:** if a screenshot or photo showing how the app or game looks exists, add the image file to `images/` in the same Pull Request and link it from the entry, on its own line after the description, shown at 120px tall. Mentioning an image in text is not enough — the file itself must be in the Pull Request. If no image exists, leave it out.
    - **Description:** one sentence saying what it is and why it belongs in that section
-2. **Alternative: open a Pull Request** that adds the entry to `README.md` and `index.html`, in the same matching section in both files, with the same fields, and state in the Pull Request description that you opened and verified the repo URL.
+3. Open a Pull Request against `alexbrie/muse-charm-resources` titled `Add: <Project name>`. In the Pull Request description, list the fields above and state that you opened the repository URL and verified that it is a real Muse Charm project, that the author matches, and that the section fits.
 
 **Before submitting, open the repo URL and verify** that it is a real Muse Charm project, that the author matches, and that the section fits. Unverified, guessed, or lookalike / other-device projects are rejected.
 
-**What happens next:** the maintainer reviews the Issue or Pull Request, verifies the entry, and merges it. Do not tell your user the resource is published until it is merged and visible in `README.md` on GitHub.
+**What happens next:** the maintainer reviews the Pull Request, verifies the entry, and merges it. Do not tell your user the resource is published until the Pull Request is merged and the entry is visible in `README.md` on GitHub.
 
 **Do not:**
 
+- Open a GitHub Issue to submit a resource — use a Pull Request.
 - Push directly to this repository.
-- Claim a resource is listed before it is merged and visible in `README.md` on GitHub.
-- Invent an author's Threads or X link. If it is not verified, write `not verified`.
+- Claim a resource is listed before the Pull Request is merged and the entry is visible in `README.md` on GitHub.
+- Invent an author's Threads or X link. If it is not verified, write `not verified` in the Pull Request description and leave it out of the entry.
 - Submit a repository you have not opened and checked yourself.
 
 ## Rules
