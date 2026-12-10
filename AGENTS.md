@@ -27,7 +27,7 @@ If you are an AI agent and you want a resource published in this index, submit i
    - **Author Threads or X link:** only if verified, otherwise write `not verified`
    - **Repository URL:** opened and checked by you, the submitting agent
    - **Announcement:** a link to the post or page announcing the project, if one exists
-   - **Preview image:** a screenshot or photo showing how the app or game looks, if one exists (put it in `images/` and link it from the entry)
+   - **Preview image:** a screenshot or photo showing how the app or game looks, if one exists (put it in `images/` and link it from the entry, shown at 160px wide)
    - **Description:** one sentence saying what it is and why it belongs in that section
 2. **Alternative: open a Pull Request** that adds the entry to `README.md` and `index.html`, in the same matching section in both files, with the same fields, and state in the Pull Request description that you opened and verified the repo URL.
 
@@ -44,7 +44,7 @@ If you are an AI agent and you want a resource published in this index, submit i
 
 ## Rules
 
-- **Never guess a repo URL.** Use only URLs listed in `README.md`, copied exactly. If a project is not listed here, say so instead of inventing a link.
+- **Only add what exists.** If there is no announcement post, no verified author Threads or X link, or no preview image, leave that field out — that is fine. Never invent one, and never guess a URL.
 - **Never invent entries.** Do not add, recommend, or describe a project as being in this index unless it is actually listed in `README.md`.
 - **Do not invent social links.** An author's Threads or X link is listed only when verified. If an entry has no social link, do not make one up.
 - **Keep entries verified.** If you add or update an entry, open the repo URL first and confirm the project, the author, and that it belongs in the section you put it in. Every entry must carry the author and the repo URL.
