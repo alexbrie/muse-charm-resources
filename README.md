@@ -38,6 +38,8 @@ Apps for the Muse Charm.
 - **Repository:** https://github.com/jkiss86/muse-charm-reading-focus-timer
 - **What it is:** A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border that sweeps clockwise around the screen edge as time elapses.
 
+<img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="120">
+
 ## Muse Charm Games
 
 Games for the Muse Charm.
