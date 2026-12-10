@@ -27,6 +27,7 @@ Apps for the Muse Charm.
 
 - **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.net/@alexbrie))
 - **Repository:** https://github.com/alexbrie/muse-charm-language-learning-app
+- **Announcement:** [Alex Brie's Threads post](https://www.threads.com/@alexbrie/post/Dgx1KocDxbZ)
 - **What it is:** A Duolingo-like language learning app template for the Muse Charm, at 480x480, with grammar-first lessons, quizzes, flashcards, and XP, plus lots of screenshots. Swap the one documented CONTENT block to build the same Charm app for another language.
 
 <img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App" height="120">
