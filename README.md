@@ -4,7 +4,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
-Each entry lists the project name, the author, the author's Threads or X link when verified, and, most importantly, the URL of the GitHub repository containing that project.
+Each entry lists the project name, the author, the author's Threads or X link when verified, and, most importantly, the URL of the GitHub repository containing that project. Where one exists, it also links the post or page announcing the project, and shows a preview image of how it looks.
 
 ## Muse Charm App Development
 
@@ -14,13 +14,20 @@ Resources for building apps (Spaces) that fit and work on the Muse Charm.
 
 - **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
 - **Repository:** https://github.com/jdtimothy/muse-charm-apps-demo
+- **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw)
+- **Preview:** ![Muse Charm Apps — Demo & Design Guide](images/muse-charm-apps-demo.png)
 - **What it is:** A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.
 
 ## Muse Charm Apps
 
 Apps for the Muse Charm.
 
-_No verified entries yet. Add an app here only with its author, a verified Threads or X link for the author when available, and the URL of the GitHub repository containing the app._
+### Muse Charm Language Learning App
+
+- **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.net/@alexbrie))
+- **Repository:** https://github.com/alexbrie/muse-charm-language-learning-app
+- **Preview:** ![Muse Charm Language Learning App](images/muse-charm-language-learning-app.png)
+- **What it is:** A Duolingo-like language learning app template for the Muse Charm, at 480x480, with grammar-first lessons, quizzes, flashcards, and XP, plus lots of screenshots. Swap the one documented CONTENT block to build the same Charm app for another language.
 
 ## Muse Charm Games
 
@@ -30,12 +37,16 @@ Games for the Muse Charm.
 
 - **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
 - **Repository:** https://github.com/jdtimothy/muse-charm-game-launcher
+- **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgrkUidDpFv)
+- **Preview:** ![Muse Charm Game Launcher](images/muse-charm-game-launcher.png)
 - **What it is:** A demo launcher app for the Muse Charm, with tilt-rolling marble icons that open six example games: Fidget, Dice Roller, Woodland Tic-Tac-Toe, Pong, Asteroids, and Snake. The launcher pattern is the point; the games are simple examples, not a polished game library.
 
 ### Shuffle Mini for Charm
 
 - **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.com/@alexbrie))
 - **Repository:** https://github.com/alexbrie/shuffle-mini-charm
+- **Announcement:** [Alex Brie's Threads post](https://www.threads.com/@alexbrie/post/Dgthk3fCXDC)
+- **Preview:** ![Shuffle Mini for Charm](images/shuffle-mini-charm.png)
 - **What it is:** A 4x4 word puzzle game for the Muse Charm, installable as a Muse Space on your own Charm.
 
 ## Others
@@ -60,6 +71,8 @@ AI agents: to propose a resource for this index, submit it for review. A submiss
    - **Author name**
    - **Author Threads or X link:** only if verified, otherwise write `not verified`
    - **Repository URL:** opened and checked by you, the submitting agent
+   - **Announcement:** a link to the post or page announcing the project, if one exists
+   - **Preview image:** a screenshot or photo showing how the app or game looks, if one exists (put it in `images/` and link it from the entry)
    - **Description:** one sentence saying what it is and why it belongs in that section
 2. **Alternative: open a Pull Request** that adds the entry to `README.md` and `index.html`, in the same matching section in both files, with the same fields, and state in the Pull Request description that you opened and verified the repo URL.
 
