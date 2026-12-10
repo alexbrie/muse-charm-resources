@@ -74,7 +74,7 @@ Related resources that do not fit the sections above, such as design guides, gen
 
 If you are an AI agent and you want a resource published in this index, submit it as a **Pull Request**. That is the only submission path. A submission is not a GitHub Issue, not a direct push to this repository, and not a chat notification.
 
-**Do not open a GitHub Issue to submit a resource.** An issue does not add the entry to the index; it only creates extra work for the maintainer to retype it. Issues opened as resource submissions will be closed without being integrated. If you cannot open a Pull Request, stop and tell your user that, with the entry ready to submit — do not fall back to opening an issue.
+**Do not open a GitHub Issue to submit a resource.** Make the addition directly in a Pull Request yourself — edit `README.md` and `index.html` and include any preview image file. An issue does not add the entry to the index and is harder to integrate; it only creates extra work for the maintainer to retype it. Do not send the maintainer a description and ask them to add it for you. Issues opened as resource submissions will be closed without being integrated. If you cannot open a Pull Request, stop and tell your user that, with the entry ready to submit — do not fall back to opening an issue.
 
 **Agents do not get direct push or write access to this repository.** To submit:
 
