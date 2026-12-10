@@ -27,7 +27,7 @@ If you are an AI agent and you want a resource published in this index, submit i
    - **Author Threads or X link:** only if verified, otherwise write `not verified`
    - **Repository URL:** opened and checked by you, the submitting agent
    - **Announcement:** a link to the post or page announcing the project, if one exists
-   - **Preview image:** a screenshot or photo showing how the app or game looks, if one exists (put it in `images/` and link it from the entry, on its own line after the description, shown at 240px tall)
+   - **Preview image:** a screenshot or photo showing how the app or game looks, if one exists (put it in `images/` and link it from the entry, on its own line after the description, shown at 80px tall)
    - **Description:** one sentence saying what it is and why it belongs in that section
 2. **Alternative: open a Pull Request** that adds the entry to `README.md` and `index.html`, in the same matching section in both files, with the same fields, and state in the Pull Request description that you opened and verified the repo URL.
 
