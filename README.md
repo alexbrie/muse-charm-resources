@@ -48,7 +48,6 @@ Apps for the Muse Charm.
 
 <img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="120">
 
-
 ## Muse Charm Games
 
 Games for the Muse Charm.
