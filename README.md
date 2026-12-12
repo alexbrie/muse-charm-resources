@@ -40,6 +40,14 @@ Apps for the Muse Charm.
 
 <img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="120">
 
+### Flashlight for Muse Charm
+
+- **Author:** James Kiss (jkiss86)
+- **Repository:** https://github.com/jkiss86/muse-charm-flashlight
+- **What it is:** A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles — a full-screen bright white light, and a softer red light that's easier on your eyes at night.
+
+<img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="120">
+
 ## Muse Charm Games
 
 Games for the Muse Charm.
