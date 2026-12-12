@@ -81,6 +81,7 @@ Small tools for working with the Muse Charm, kept in this repository under [`too
 - **What it is:** Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.
 
 <img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="120">
+<img src="images/charm-empty-panel.png" alt="Empty Muse Charm panel, white screen" height="120">
 
 ## Others
 

@@ -6,6 +6,7 @@ Charm bezel, ready for GitHub READMEs and social posts. Built by Alex Brie
 Charm apps; the geometry is measured from a real Charm.
 
 ![Example: Shuffle Mini framed in the rendered bezel](example.png)
+![Empty Charm panel, white screen](empty-panel.png)
 
 ## The pipeline
 
