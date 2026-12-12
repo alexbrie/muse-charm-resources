@@ -6,19 +6,6 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 
 Each entry lists the project name, the author, the author's Threads or X link when verified, and, most importantly, the URL of the GitHub repository containing that project. Where one exists, it also links the post or page announcing the project, and shows a preview image of how it looks.
 
-## Muse Charm App Development
-
-Resources for building apps (Spaces) that fit and work on the Muse Charm.
-
-### Muse Charm Apps — Demo & Design Guide
-
-- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
-- **Repository:** https://github.com/jdtimothy/muse-charm-apps-demo
-- **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw)
-- **What it is:** A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.
-
-<img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo & Design Guide" height="120">
-
 ## Muse Charm Apps
 
 Apps for the Muse Charm.
@@ -70,9 +57,19 @@ Games for the Muse Charm.
 
 <img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm" height="120">
 
-## Tools
 
-Small tools for working with the Muse Charm, kept in this repository under [`tools/`](tools/).
+## Muse Charm App Development
+
+Resources for building apps (Spaces) that fit and work on the Muse Charm.
+
+### Muse Charm Apps — Demo & Design Guide
+
+- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
+- **Repository:** https://github.com/jdtimothy/muse-charm-apps-demo
+- **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw)
+- **What it is:** A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.
+
+<img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo & Design Guide" height="120">
 
 ### Charm Screenshot Pipeline
 
@@ -80,8 +77,7 @@ Small tools for working with the Muse Charm, kept in this repository under [`too
 - **Repository:** https://github.com/alexbrie/muse-charm-resources/tree/main/tools/charm-screenshot-pipeline
 - **What it is:** Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.
 
-<img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="120">
-<img src="images/charm-empty-panel.png" alt="Empty Muse Charm panel, white screen" height="120">
+<img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="120"> <img src="images/charm-empty-panel.png" alt="Empty Muse Charm panel, white screen" height="120">
 
 ## Others
 
