@@ -70,6 +70,18 @@ Games for the Muse Charm.
 
 <img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm" height="120">
 
+## Tools
+
+Small tools for working with the Muse Charm, kept in this repository under [`tools/`](tools/).
+
+### Charm Screenshot Pipeline
+
+- **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.com/@alexbrie))
+- **Repository:** https://github.com/alexbrie/muse-charm-resources/tree/main/tools/charm-screenshot-pipeline
+- **What it is:** Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.
+
+<img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="120">
+
 ## Others
 
 Related resources that do not fit the sections above, such as design guides, general guidelines, tips, and hardware SDKs.
