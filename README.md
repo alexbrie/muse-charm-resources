@@ -6,19 +6,6 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 
 Each entry lists the project name, the author, the author's Threads or X link when verified, and, most importantly, the URL of the GitHub repository containing that project. Where one exists, it also links the post or page announcing the project, and shows a preview image of how it looks.
 
-## Muse Charm App Development
-
-Resources for building apps (Spaces) that fit and work on the Muse Charm.
-
-### Muse Charm Apps — Demo & Design Guide
-
-- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
-- **Repository:** https://github.com/jdtimothy/muse-charm-apps-demo
-- **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw)
-- **What it is:** A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.
-
-<img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo & Design Guide" height="120">
-
 ## Muse Charm Apps
 
 Apps for the Muse Charm.
@@ -32,6 +19,14 @@ Apps for the Muse Charm.
 
 <img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App" height="120">
 
+### Charming Particles
+
+- **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.net/@alexbrie))
+- **Repository:** https://github.com/alexbrie/charming-particles
+- **What it is:** A particle simulator for the Muse Charm with a Zen breathing mode — guide particles to a border target with your touch and a soft glow sweeps radially around the border as they gather, paced to your breath, with a quiet generative soundscape.
+
+<img src="images/muse-charm-particle-zen.png" alt="Charming Particles" height="120">
+
 ### Reading Focus Timer for Muse Charm
 
 - **Author:** James Kiss (jkiss86)
@@ -39,6 +34,14 @@ Apps for the Muse Charm.
 - **What it is:** A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border that sweeps clockwise around the screen edge as time elapses.
 
 <img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="120">
+
+### Flashlight for Muse Charm
+
+- **Author:** James Kiss (jkiss86)
+- **Repository:** https://github.com/jkiss86/muse-charm-flashlight
+- **What it is:** A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles — a full-screen bright white light, and a softer red light that's easier on your eyes at night.
+
+<img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="120">
 
 ## Muse Charm Games
 
@@ -61,6 +64,37 @@ Games for the Muse Charm.
 - **What it is:** A 4x4 word puzzle game for the Muse Charm, installable as a Muse Space on your own Charm.
 
 <img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm" height="120">
+
+### Space Blasters for Muse Charm
+
+- **Author:** James Kiss (jkiss86)
+- **Repository:** https://github.com/jkiss86/muse-charm-space-blasters-game
+- **What it is:** A Space Invaders-style arcade game for the Muse Charm at 480x480 — drag to steer an auto-firing ship through escalating alien waves, with 3 lives, a +100 extra-life pickup, and a ship you can recolor to match your own Muse.
+
+<img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="120">
+
+
+
+## Muse Charm App Development
+
+Resources for building apps (Spaces) that fit and work on the Muse Charm.
+
+### Muse Charm Apps — Demo & Design Guide
+
+- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
+- **Repository:** https://github.com/jdtimothy/muse-charm-apps-demo
+- **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw)
+- **What it is:** A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.
+
+<img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo & Design Guide" height="120">
+
+### Charm Screenshot Pipeline
+
+- **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.com/@alexbrie))
+- **Repository:** https://github.com/alexbrie/muse-charm-resources/tree/main/tools/charm-screenshot-pipeline
+- **What it is:** Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.
+
+<img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="120"> <img src="images/charm-empty-panel.png" alt="Empty Muse Charm panel, white screen" height="120">
 
 ## Others
 
