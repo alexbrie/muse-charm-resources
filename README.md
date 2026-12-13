@@ -19,13 +19,13 @@ Apps for the Muse Charm.
 
 <img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App" height="120">
 
-### Muse Charm Particle Zen
+### Charming Particles
 
 - **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.net/@alexbrie))
-- **Repository:** https://github.com/alexbrie/muse-charm-particle-zen
+- **Repository:** https://github.com/alexbrie/charming-particles
 - **What it is:** A particle simulator for the Muse Charm with a Zen breathing mode — guide particles to a border target with your touch and a soft glow sweeps radially around the border as they gather, paced to your breath, with a quiet generative soundscape.
 
-<img src="images/muse-charm-particle-zen.png" alt="Muse Charm Particle Zen" height="120">
+<img src="images/muse-charm-particle-zen.png" alt="Charming Particles" height="120">
 
 ### Reading Focus Timer for Muse Charm
 
