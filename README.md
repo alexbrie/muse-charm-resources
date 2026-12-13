@@ -65,6 +65,15 @@ Games for the Muse Charm.
 
 <img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm" height="120">
 
+### Space Blasters for Muse Charm
+
+- **Author:** James Kiss (jkiss86)
+- **Repository:** https://github.com/jkiss86/muse-charm-space-blasters-game
+- **What it is:** A Space Invaders-style arcade game for the Muse Charm at 480x480 — drag to steer an auto-firing ship through escalating alien waves, with 3 lives, a +100 extra-life pickup, and a ship you can recolor to match your own Muse.
+
+<img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="120">
+
+
 
 ## Muse Charm App Development
 
