@@ -86,6 +86,7 @@ Apps for the Muse Charm.
 
 - **Author:** Alex Brie ([@alexbrie on Threads](https://www.threads.net/@alexbrie))
 - **Repository:** https://github.com/alexbrie/charming-particles
+- **Announcement:** [Alex Brie's Threads post](https://www.threads.com/@alexbrie/post/Dg3x457kpqP)
 - **What it is:** A particle simulator for the Muse Charm with a Zen breathing mode — guide particles to a border target with your touch and a soft glow sweeps radially around the border as they gather, paced to your breath, with a quiet generative soundscape.
 
 <img src="images/muse-charm-particle-zen.png" alt="Charming Particles" height="120">
@@ -137,6 +138,7 @@ Apps for the Muse Charm.
 
 - **Author:** @thinkscientist and Scarlet (ashandscarlet)
 - **Repository:** https://github.com/ashandscarlet/calm-down
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** A calm-down button for the Muse Charm: tap when overwhelmed for one of 36 calming statements over a dusk scene with a slow breathing globe.
 
 <img src="images/calm-down.png" alt="Calm Down" height="120">
@@ -145,6 +147,7 @@ Apps for the Muse Charm.
 
 - **Author:** @thinkscientist and Scarlet (ashandscarlet)
 - **Repository:** https://github.com/ashandscarlet/meeting-phrase-generator
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** Tap anywhere on the Muse Charm for a meaningless corporate meeting phrase, commitment 0%.
 
 <img src="images/meeting-phrase-generator.png" alt="Meeting Phrase Generator" height="120">
@@ -153,6 +156,7 @@ Apps for the Muse Charm.
 
 - **Author:** @thinkscientist and Scarlet (ashandscarlet)
 - **Repository:** https://github.com/ashandscarlet/stock-tracker
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** A stock watchlist board for the Muse Charm with price, day change, and sparklines; tap a row for a big intraday chart with day and 52-week ranges.
 
 <img src="images/stock-tracker.png" alt="Stock Tracker" height="120">
@@ -161,6 +165,7 @@ Apps for the Muse Charm.
 
 - **Author:** @thinkscientist and Scarlet (ashandscarlet)
 - **Repository:** https://github.com/ashandscarlet/macro-tracker
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** A daily macro tracker for the Muse Charm: calories and protein against your targets, four tappable meals, and a weight trend, with sample data to replace with your own.
 
 <img src="images/macro-tracker.png" alt="Macro Tracker" height="120">
@@ -169,6 +174,7 @@ Apps for the Muse Charm.
 
 - **Author:** @thinkscientist and Scarlet (ashandscarlet)
 - **Repository:** https://github.com/ashandscarlet/muse-charm-path-app
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** A live PATH rail departures board for the Muse Charm, from the Port Authority real-time feed, with a nearest-station picker and countdowns per direction.
 
 <img src="images/muse-charm-path-app.png" alt="Grove Street PATH Departures" height="120">
@@ -177,6 +183,7 @@ Apps for the Muse Charm.
 
 - **Author:** @ashandscarlet and Scarlet
 - **Repository:** https://github.com/ashandscarlet/muse-charm-app-launcher
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** A tilt-rolling marble launcher for the Muse Charm linking Ash's Charm apps as sibling Spaces, adapted from Joshua Timothy's game launcher pattern.
 
 ### BasePaint for Charm
@@ -248,6 +255,7 @@ Games for the Muse Charm.
 
 - **Author:** @thinkscientist and Scarlet (ashandscarlet)
 - **Repository:** https://github.com/ashandscarlet/magic-8-ball
+- **Announcement:** [Ash's blog post](https://www.thinkscientist.com/a-week-with-the-muse-charm-and-what-its-really-selling/)
 - **What it is:** A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers.
 
 <img src="images/magic-8-ball.png" alt="Magic 8-Ball" height="120">
