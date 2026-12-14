@@ -51,6 +51,103 @@ Apps for the Muse Charm.
 
 <img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm" height="120">
 
+### Pocket Watch
+
+- **Author:** @thinkscientist and Scarlet, his Muse (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/pocket-watch
+- **What it is:** A full-screen classical pocket-watch face for the Muse Charm, with Roman numerals, a small-seconds sub-dial, and a day/date complication.
+
+<img src="images/pocket-watch.png" alt="Pocket Watch" height="120">
+
+### Charm Chat
+
+- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
+- **Repository:** https://github.com/jdtimothy/charm-chat
+- **What it is:** A chat app for the Muse Charm that runs a small language model (LFM2.5-350M) entirely on-device, with a custom Charm keyboard and offline use after the first download.
+
+<img src="images/charm-chat.jpg" alt="Charm Chat" height="120">
+
+### Calm Down
+
+- **Author:** @thinkscientist and Scarlet (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/calm-down
+- **What it is:** A calm-down button for the Muse Charm: tap when overwhelmed for one of 36 calming statements over a dusk scene with a slow breathing globe.
+
+<img src="images/calm-down.png" alt="Calm Down" height="120">
+
+### Meeting Phrase Generator
+
+- **Author:** @thinkscientist and Scarlet (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/meeting-phrase-generator
+- **What it is:** Tap anywhere on the Muse Charm for a meaningless corporate meeting phrase, commitment 0%.
+
+<img src="images/meeting-phrase-generator.png" alt="Meeting Phrase Generator" height="120">
+
+### Stock Tracker
+
+- **Author:** @thinkscientist and Scarlet (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/stock-tracker
+- **What it is:** A stock watchlist board for the Muse Charm with price, day change, and sparklines; tap a row for a big intraday chart with day and 52-week ranges.
+
+<img src="images/stock-tracker.png" alt="Stock Tracker" height="120">
+
+### Macro Tracker
+
+- **Author:** @thinkscientist and Scarlet (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/macro-tracker
+- **What it is:** A daily macro tracker for the Muse Charm: calories and protein against your targets, four tappable meals, and a weight trend, with sample data to replace with your own.
+
+<img src="images/macro-tracker.png" alt="Macro Tracker" height="120">
+
+### Grove Street PATH Departures
+
+- **Author:** @thinkscientist and Scarlet (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/muse-charm-path-app
+- **What it is:** A live PATH rail departures board for the Muse Charm, from the Port Authority real-time feed, with a nearest-station picker and countdowns per direction.
+
+<img src="images/muse-charm-path-app.png" alt="Grove Street PATH Departures" height="120">
+
+### Muse Charm App Launcher
+
+- **Author:** @ashandscarlet and Scarlet
+- **Repository:** https://github.com/ashandscarlet/muse-charm-app-launcher
+- **What it is:** A tilt-rolling marble launcher for the Muse Charm linking Ash's Charm apps as sibling Spaces, adapted from Joshua Timothy's game launcher pattern.
+
+### BasePaint for Charm
+
+- **Author:** ryanfoxeth
+- **Repository:** https://github.com/ryanfoxeth/basepaint-charm
+- **What it is:** A viewer for BasePaint's daily collaborative pixel canvas on the Muse Charm: live canvas, palette, theme vote leaders, and a past-canvas gallery.
+
+### CharMP3
+
+- **Author:** sloanhawthorne
+- **Repository:** https://github.com/sloanhawthorne/CharMP3
+- **What it is:** A full-screen MP3 player for the Muse Charm for your own music files, with a hold-to-search keyboard.
+
+### FC-CF
+
+- **Author:** inuro
+- **Repository:** https://github.com/inuro/FC-CF
+- **What it is:** A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware.
+
+<img src="images/fc-cf.jpg" alt="FC-CF" height="120">
+
+### TZ-ZT
+
+- **Author:** inuro
+- **Repository:** https://github.com/inuro/TZ-ZT
+- **What it is:** A timezone converter Space for the Muse Charm: two stacked halves show the same moment in two zones, adjusted by swipes, verified on real hardware.
+
+<img src="images/tz-zt.jpg" alt="TZ-ZT" height="120">
+
+### FORGE
+
+- **Author:** a-makelky
+- **Repository:** https://github.com/a-makelky/forge-charm
+- **What it is:** A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480.
+
+
 ## Muse Charm Games
 
 Games for the Muse Charm.
@@ -83,6 +180,21 @@ Games for the Muse Charm.
 
 
 
+### Magic 8-Ball
+
+- **Author:** @thinkscientist and Scarlet (ashandscarlet)
+- **Repository:** https://github.com/ashandscarlet/magic-8-ball
+- **What it is:** A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers.
+
+<img src="images/magic-8-ball.png" alt="Magic 8-Ball" height="120">
+
+### Muse Charm Coin Flip
+
+- **Author:** dlowaislop
+- **Repository:** https://github.com/dlowaislop/muse-charm-coin-flip
+- **What it is:** A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink sounds, haptics, and a heads/tails tally.
+
+
 ## Muse Charm App Development
 
 Resources for building apps (Spaces) that fit and work on the Muse Charm.
@@ -103,6 +215,41 @@ Resources for building apps (Spaces) that fit and work on the Muse Charm.
 - **What it is:** Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.
 
 <img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="120"> <img src="images/charm-empty-panel.png" alt="Empty Muse Charm panel, white screen" height="120">
+
+### muse-charm-apps (justmaiko12)
+
+- **Author:** justmaiko12
+- **Repository:** https://github.com/justmaiko12/muse-charm-apps
+- **What it is:** A starter kit for Muse Charm apps: a layout kit with measured screen rules and enforced minimum text sizes, photo-calibrated safe areas, a calibration screen, example apps, and a Flow State tasks app.
+
+### Muse Charm Apps Templates
+
+- **Author:** jonathancruzate
+- **Repository:** https://github.com/jonathancruzate/muse-charm-apps
+- **What it is:** Reusable full-stack app templates for the Muse Charm (dash, maps, mail, passes, messages, email, card guide), built with the Create Charm Apps design system.
+
+### muse-charm Agent Skill
+
+- **Author:** richlira
+- **Repository:** https://github.com/richlira/muse-charm-skill
+- **What it is:** An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game templates, a screen-geometry checker, and finished examples.
+
+<img src="images/muse-charm-skill.png" alt="muse-charm Agent Skill" height="120">
+
+### Charm Kit
+
+- **Author:** tiny-agent-company
+- **Repository:** https://github.com/tiny-agent-company/charm-kit
+- **What it is:** A toolkit for building widgets for the Muse Charm with a coding agent: components, a codebook, agent skills, an emulator, and design validation.
+
+<img src="images/charm-kit.webp" alt="Charm Kit" height="120">
+
+### meta-muse-charm-apps
+
+- **Author:** DontFretBrett
+- **Repository:** https://github.com/DontFretBrett/meta-muse-charm-apps
+- **What it is:** Practical documentation from building and testing Spaces on a real retail Muse Charm: measured spec, design system, phone-handoff setup pattern, lessons learned, and example HTML apps.
+
 
 ## Others
 
