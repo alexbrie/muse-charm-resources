@@ -43,6 +43,14 @@ Apps for the Muse Charm.
 
 <img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="120">
 
+### Pocket Dice for Muse Charm
+
+- **Author:** James Kiss (jkiss86)
+- **Repository:** https://github.com/jkiss86/muse-charm-dice-app
+- **What it is:** A dice roller for the Muse Charm at 480x480 — a classic 2×d6 pair, the full D&D polyhedral set (d4, d6, d8, d10, d12, d20, and percentile d100) and a coin flip, with 12 dice finishes, synthesized table-roll sounds, and shake-to-roll.
+
+<img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm" height="120">
+
 ## Muse Charm Games
 
 Games for the Muse Charm.
