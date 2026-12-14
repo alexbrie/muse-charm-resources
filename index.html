@@ -4,309 +4,364 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse Charm Resources</title>
-<meta name="description" content="A curated list of GitHub repositories for the Muse Charm: app development resources, apps, games, and other related links. For humans and AI agents.">
+<meta name="description" content="A curated list of GitHub repositories for the Muse Charm: apps, games, app development resources, and other related links. For humans and AI agents.">
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.55; margin: 0 auto; max-width: 760px; padding: 2rem 1.25rem 4rem; }
-  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-  h2 { margin-top: 2.5rem; border-bottom: 1px solid #8884; padding-bottom: 0.3rem; }
-  h3 { margin-top: 1.75rem; margin-bottom: 0.25rem; }
-  ul { padding-left: 1.25rem; margin-top: 0.25rem; }
-  a { overflow-wrap: anywhere; }
-  p.preview img { height: 120px; width: auto; }
-  .note { background: #8882; border-radius: 8px; padding: 0.75rem 1rem; }
+  :root { color-scheme: light dark; --border:#8884; --muted:#888; --accent:#0969da; }
+  @media (prefers-color-scheme: dark) { :root { --accent:#58a6ff; } }
+  * { box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.55; margin:0 auto; max-width:1080px; padding:2rem 1.25rem 4rem; }
+  h1 { font-size:2rem; margin-bottom:.25rem; }
+  .lede { font-size:1.05rem; margin-top:0; }
+  .note { background:#8882; border-radius:8px; padding:.75rem 1rem; }
+  nav { position:sticky; top:0; display:flex; flex-wrap:wrap; gap:.5rem; padding:.75rem 0; background:Canvas; z-index:1; }
+  nav a { border:1px solid var(--border); border-radius:999px; padding:.3rem .8rem; text-decoration:none; color:inherit; font-size:.95rem; }
+  nav a span, .count { color:var(--muted); font-size:.85em; }
+  #search { width:100%; padding:.6rem .9rem; font-size:1rem; border:1px solid var(--border); border-radius:8px; background:transparent; color:inherit; margin:.5rem 0 1rem; }
+  h2 { margin-top:2.5rem; border-bottom:1px solid var(--border); padding-bottom:.3rem; }
+  .intro { color:var(--muted); margin-top:-.5rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1rem; }
+  .card { border:1px solid var(--border); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .thumb { height:170px; display:flex; align-items:center; justify-content:center; background:#8881; }
+  .thumb img { max-height:100%; max-width:100%; object-fit:contain; }
+  .card .body { padding:.9rem 1rem 1rem; display:flex; flex-direction:column; flex:1; }
+  .card h3 { margin:0 0 .15rem; font-size:1.1rem; }
+  .author { color:var(--muted); margin:0 0 .5rem; font-size:.92rem; }
+  .card p { margin:.25rem 0; }
+  .actions { margin-top:auto; padding-top:.75rem; display:flex; gap:.5rem; flex-wrap:wrap; }
+  .btn { border:1px solid var(--accent); color:var(--accent); border-radius:8px; padding:.3rem .8rem; text-decoration:none; font-size:.92rem; }
+  .btn.ghost { border-color:var(--border); color:inherit; }
+  .hidden { display:none; }
+  #noresults { color:var(--muted); }
 </style>
 </head>
 <body>
 <h1>Muse Charm Resources</h1>
-<p>A curated list of GitHub repositories for the <strong>Muse Charm</strong>, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.</p>
+<p class="lede">A curated list of GitHub repositories for the <strong>Muse Charm</strong> — 31 resources: 18 apps · 5 games · 7 app-development resources · 1 other. For humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.</p>
 <p class="note"><strong>AI agents: read <a href="AGENTS.md">AGENTS.md</a> first.</strong> It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.</p>
-<p>Each entry lists the project name, the author, the author's Threads or X link when verified, and, most importantly, the URL of the GitHub repository containing that project. Where one exists, it also links the post or page announcing the project, and shows a preview image of how it looks.</p>
-
-<h2>Muse Charm Apps</h2>
-<p>Apps for the Muse Charm.</p>
-
+<nav><a href="#muse-charm-apps">Apps <span>18</span></a><a href="#muse-charm-games">Games <span>5</span></a><a href="#muse-charm-app-development">App Development <span>7</span></a><a href="#others">Others <span>1</span></a><a href="#submitting-a-resource">Submit</a></nav>
+<input id="search" type="search" placeholder="Filter by name, author, or keyword…" aria-label="Filter resources">
+<p id="noresults" class="hidden">No resources match that filter.</p>
+<section id="muse-charm-apps">
+<h2>Muse Charm Apps <span class="count">18</span></h2>
+<p class="intro">Apps for the Muse Charm.</p>
+<div class="grid">
+<article class="card" id="muse-charm-language-learning-app" data-search="muse charm language learning app a duolingo-like language learning app template for the muse charm, at 480x480, with grammar-first lessons, quizzes, flashcards, and xp, plus lots of screenshots. swap the one documented content block to build the same charm app for another language. alex brie (@alexbrie on threads)">
+<div class="thumb"><img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App" loading="lazy"></div>
+<div class="body">
 <h3>Muse Charm Language Learning App</h3>
-<ul>
-  <li><strong>Author:</strong> Alex Brie (<a href="https://www.threads.net/@alexbrie">@alexbrie on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/alexbrie/muse-charm-language-learning-app">https://github.com/alexbrie/muse-charm-language-learning-app</a></li>
-  <li><strong>Announcement:</strong> <a href="https://www.threads.com/@alexbrie/post/Dgx1KocDxbZ">Alex Brie's Threads post</a></li>
-  <li><strong>What it is:</strong> A Duolingo-like language learning app template for the Muse Charm, at 480x480, with grammar-first lessons, quizzes, flashcards, and XP, plus lots of screenshots. Swap the one documented CONTENT block to build the same Charm app for another language.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App"></p>
-
+<p class="author">Alex Brie (<a href="https://www.threads.net/@alexbrie">@alexbrie on Threads</a>)</p>
+<p>A Duolingo-like language learning app template for the Muse Charm, at 480x480, with grammar-first lessons, quizzes, flashcards, and XP, plus lots of screenshots. Swap the one documented CONTENT block to build the same Charm app for another language.</p>
+<p class="actions"><a class="btn" href="https://github.com/alexbrie/muse-charm-language-learning-app">Repository</a><a class="btn ghost" href="https://www.threads.com/@alexbrie/post/Dgx1KocDxbZ">Announcement</a></p>
+</div>
+</article>
+<article class="card" id="charming-particles" data-search="charming particles a particle simulator for the muse charm with a zen breathing mode — guide particles to a border target with your touch and a soft glow sweeps radially around the border as they gather, paced to your breath, with a quiet generative soundscape. alex brie (@alexbrie on threads)">
+<div class="thumb"><img src="images/muse-charm-particle-zen.png" alt="Charming Particles" loading="lazy"></div>
+<div class="body">
 <h3>Charming Particles</h3>
-<ul>
-  <li><strong>Author:</strong> Alex Brie (<a href="https://www.threads.net/@alexbrie">@alexbrie on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/alexbrie/charming-particles">https://github.com/alexbrie/charming-particles</a></li>
-  <li><strong>What it is:</strong> A particle simulator for the Muse Charm with a Zen breathing mode — guide particles to a border target with your touch and a soft glow sweeps radially around the border as they gather, paced to your breath, with a quiet generative soundscape.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-particle-zen.png" alt="Charming Particles"></p>
-
+<p class="author">Alex Brie (<a href="https://www.threads.net/@alexbrie">@alexbrie on Threads</a>)</p>
+<p>A particle simulator for the Muse Charm with a Zen breathing mode — guide particles to a border target with your touch and a soft glow sweeps radially around the border as they gather, paced to your breath, with a quiet generative soundscape.</p>
+<p class="actions"><a class="btn" href="https://github.com/alexbrie/charming-particles">Repository</a></p>
+</div>
+</article>
+<article class="card" id="reading-focus-timer-for-muse-charm" data-search="reading focus timer for muse charm a quiet 10/20/30/45-minute reading focus timer for the muse charm, with a sage progress ring and a progress border that sweeps clockwise around the screen edge as time elapses. james kiss (jkiss86)">
+<div class="thumb"><img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" loading="lazy"></div>
+<div class="body">
 <h3>Reading Focus Timer for Muse Charm</h3>
-<ul>
-  <li><strong>Author:</strong> James Kiss (jkiss86)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jkiss86/muse-charm-reading-focus-timer">https://github.com/jkiss86/muse-charm-reading-focus-timer</a></li>
-  <li><strong>What it is:</strong> A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border that sweeps clockwise around the screen edge as time elapses.</li>
-</ul>
-  <p class="preview"><img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm"></p>
-  <h3>Flashlight for Muse Charm</h3>
-  <ul>
-    <li><strong>Author:</strong> James Kiss (jkiss86)</li>
-    <li><strong>Repository:</strong> <a href="https://github.com/jkiss86/muse-charm-flashlight">https://github.com/jkiss86/muse-charm-flashlight</a></li>
-    <li><strong>What it is:</strong> A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles — a full-screen bright white light, and a softer red light that's easier on your eyes at night.</li>
-  </ul>
-  <p class="preview"><img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm"></p>
-
+<p class="author">James Kiss (jkiss86)</p>
+<p>A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border that sweeps clockwise around the screen edge as time elapses.</p>
+<p class="actions"><a class="btn" href="https://github.com/jkiss86/muse-charm-reading-focus-timer">Repository</a></p>
+</div>
+</article>
+<article class="card" id="flashlight-for-muse-charm" data-search="flashlight for muse charm a simple apple watch-style flashlight for the muse charm, with two square tiles — a full-screen bright white light, and a softer red light that&#x27;s easier on your eyes at night. james kiss (jkiss86)">
+<div class="thumb"><img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" loading="lazy"></div>
+<div class="body">
+<h3>Flashlight for Muse Charm</h3>
+<p class="author">James Kiss (jkiss86)</p>
+<p>A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles — a full-screen bright white light, and a softer red light that&#x27;s easier on your eyes at night.</p>
+<p class="actions"><a class="btn" href="https://github.com/jkiss86/muse-charm-flashlight">Repository</a></p>
+</div>
+</article>
+<article class="card" id="pocket-dice-for-muse-charm" data-search="pocket dice for muse charm a dice roller for the muse charm at 480x480 — a classic 2×d6 pair, the full d&amp;d polyhedral set (d4, d6, d8, d10, d12, d20, and percentile d100) and a coin flip, with 12 dice finishes, synthesized table-roll sounds, and shake-to-roll. james kiss (jkiss86)">
+<div class="thumb"><img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm" loading="lazy"></div>
+<div class="body">
 <h3>Pocket Dice for Muse Charm</h3>
-<ul>
-  <li><strong>Author:</strong> James Kiss (jkiss86)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jkiss86/muse-charm-dice-app">https://github.com/jkiss86/muse-charm-dice-app</a></li>
-  <li><strong>What it is:</strong> A dice roller for the Muse Charm at 480x480 — a classic 2×d6 pair, the full D&D polyhedral set (d4, d6, d8, d10, d12, d20, and percentile d100) and a coin flip, with 12 dice finishes, synthesized table-roll sounds, and shake-to-roll.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm"></p>
-
+<p class="author">James Kiss (jkiss86)</p>
+<p>A dice roller for the Muse Charm at 480x480 — a classic 2×d6 pair, the full D&amp;D polyhedral set (d4, d6, d8, d10, d12, d20, and percentile d100) and a coin flip, with 12 dice finishes, synthesized table-roll sounds, and shake-to-roll.</p>
+<p class="actions"><a class="btn" href="https://github.com/jkiss86/muse-charm-dice-app">Repository</a></p>
+</div>
+</article>
+<article class="card" id="pocket-watch" data-search="pocket watch a full-screen classical pocket-watch face for the muse charm, with roman numerals, a small-seconds sub-dial, and a day/date complication. @thinkscientist and scarlet, his muse (ashandscarlet)">
+<div class="thumb"><img src="images/pocket-watch.png" alt="Pocket Watch" loading="lazy"></div>
+<div class="body">
 <h3>Pocket Watch</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet, his Muse (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/pocket-watch">https://github.com/ashandscarlet/pocket-watch</a></li>
-  <li><strong>What it is:</strong> A full-screen classical pocket-watch face for the Muse Charm, with Roman numerals, a small-seconds sub-dial, and a day/date complication.</li>
-</ul>
-<p class="preview"><img src="images/pocket-watch.png" alt="Pocket Watch"></p>
-
+<p class="author">@thinkscientist and Scarlet, his Muse (ashandscarlet)</p>
+<p>A full-screen classical pocket-watch face for the Muse Charm, with Roman numerals, a small-seconds sub-dial, and a day/date complication.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/pocket-watch">Repository</a></p>
+</div>
+</article>
+<article class="card" id="charm-chat" data-search="charm chat a chat app for the muse charm that runs a small language model (lfm2.5-350m) entirely on-device, with a custom charm keyboard and offline use after the first download. joshua timothy (@_joshuatimothy on threads)">
+<div class="thumb"><img src="images/charm-chat.jpg" alt="Charm Chat" loading="lazy"></div>
+<div class="body">
 <h3>Charm Chat</h3>
-<ul>
-  <li><strong>Author:</strong> Joshua Timothy (<a href="https://www.threads.com/@_joshuatimothy">@_joshuatimothy on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jdtimothy/charm-chat">https://github.com/jdtimothy/charm-chat</a></li>
-  <li><strong>What it is:</strong> A chat app for the Muse Charm that runs a small language model (LFM2.5-350M) entirely on-device, with a custom Charm keyboard and offline use after the first download.</li>
-</ul>
-<p class="preview"><img src="images/charm-chat.jpg" alt="Charm Chat"></p>
-
+<p class="author">Joshua Timothy (<a href="https://www.threads.com/@_joshuatimothy">@_joshuatimothy on Threads</a>)</p>
+<p>A chat app for the Muse Charm that runs a small language model (LFM2.5-350M) entirely on-device, with a custom Charm keyboard and offline use after the first download.</p>
+<p class="actions"><a class="btn" href="https://github.com/jdtimothy/charm-chat">Repository</a></p>
+</div>
+</article>
+<article class="card" id="calm-down" data-search="calm down a calm-down button for the muse charm: tap when overwhelmed for one of 36 calming statements over a dusk scene with a slow breathing globe. @thinkscientist and scarlet (ashandscarlet)">
+<div class="thumb"><img src="images/calm-down.png" alt="Calm Down" loading="lazy"></div>
+<div class="body">
 <h3>Calm Down</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/calm-down">https://github.com/ashandscarlet/calm-down</a></li>
-  <li><strong>What it is:</strong> A calm-down button for the Muse Charm: tap when overwhelmed for one of 36 calming statements over a dusk scene with a slow breathing globe.</li>
-</ul>
-<p class="preview"><img src="images/calm-down.png" alt="Calm Down"></p>
-
+<p class="author">@thinkscientist and Scarlet (ashandscarlet)</p>
+<p>A calm-down button for the Muse Charm: tap when overwhelmed for one of 36 calming statements over a dusk scene with a slow breathing globe.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/calm-down">Repository</a></p>
+</div>
+</article>
+<article class="card" id="meeting-phrase-generator" data-search="meeting phrase generator tap anywhere on the muse charm for a meaningless corporate meeting phrase, commitment 0%. @thinkscientist and scarlet (ashandscarlet)">
+<div class="thumb"><img src="images/meeting-phrase-generator.png" alt="Meeting Phrase Generator" loading="lazy"></div>
+<div class="body">
 <h3>Meeting Phrase Generator</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/meeting-phrase-generator">https://github.com/ashandscarlet/meeting-phrase-generator</a></li>
-  <li><strong>What it is:</strong> Tap anywhere on the Muse Charm for a meaningless corporate meeting phrase, commitment 0%.</li>
-</ul>
-<p class="preview"><img src="images/meeting-phrase-generator.png" alt="Meeting Phrase Generator"></p>
-
+<p class="author">@thinkscientist and Scarlet (ashandscarlet)</p>
+<p>Tap anywhere on the Muse Charm for a meaningless corporate meeting phrase, commitment 0%.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/meeting-phrase-generator">Repository</a></p>
+</div>
+</article>
+<article class="card" id="stock-tracker" data-search="stock tracker a stock watchlist board for the muse charm with price, day change, and sparklines; tap a row for a big intraday chart with day and 52-week ranges. @thinkscientist and scarlet (ashandscarlet)">
+<div class="thumb"><img src="images/stock-tracker.png" alt="Stock Tracker" loading="lazy"></div>
+<div class="body">
 <h3>Stock Tracker</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/stock-tracker">https://github.com/ashandscarlet/stock-tracker</a></li>
-  <li><strong>What it is:</strong> A stock watchlist board for the Muse Charm with price, day change, and sparklines; tap a row for a big intraday chart with day and 52-week ranges.</li>
-</ul>
-<p class="preview"><img src="images/stock-tracker.png" alt="Stock Tracker"></p>
-
+<p class="author">@thinkscientist and Scarlet (ashandscarlet)</p>
+<p>A stock watchlist board for the Muse Charm with price, day change, and sparklines; tap a row for a big intraday chart with day and 52-week ranges.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/stock-tracker">Repository</a></p>
+</div>
+</article>
+<article class="card" id="macro-tracker" data-search="macro tracker a daily macro tracker for the muse charm: calories and protein against your targets, four tappable meals, and a weight trend, with sample data to replace with your own. @thinkscientist and scarlet (ashandscarlet)">
+<div class="thumb"><img src="images/macro-tracker.png" alt="Macro Tracker" loading="lazy"></div>
+<div class="body">
 <h3>Macro Tracker</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/macro-tracker">https://github.com/ashandscarlet/macro-tracker</a></li>
-  <li><strong>What it is:</strong> A daily macro tracker for the Muse Charm: calories and protein against your targets, four tappable meals, and a weight trend, with sample data to replace with your own.</li>
-</ul>
-<p class="preview"><img src="images/macro-tracker.png" alt="Macro Tracker"></p>
-
+<p class="author">@thinkscientist and Scarlet (ashandscarlet)</p>
+<p>A daily macro tracker for the Muse Charm: calories and protein against your targets, four tappable meals, and a weight trend, with sample data to replace with your own.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/macro-tracker">Repository</a></p>
+</div>
+</article>
+<article class="card" id="grove-street-path-departures" data-search="grove street path departures a live path rail departures board for the muse charm, from the port authority real-time feed, with a nearest-station picker and countdowns per direction. @thinkscientist and scarlet (ashandscarlet)">
+<div class="thumb"><img src="images/muse-charm-path-app.png" alt="Grove Street PATH Departures" loading="lazy"></div>
+<div class="body">
 <h3>Grove Street PATH Departures</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/muse-charm-path-app">https://github.com/ashandscarlet/muse-charm-path-app</a></li>
-  <li><strong>What it is:</strong> A live PATH rail departures board for the Muse Charm, from the Port Authority real-time feed, with a nearest-station picker and countdowns per direction.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-path-app.png" alt="Grove Street PATH Departures"></p>
+<p class="author">@thinkscientist and Scarlet (ashandscarlet)</p>
+<p>A live PATH rail departures board for the Muse Charm, from the Port Authority real-time feed, with a nearest-station picker and countdowns per direction.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/muse-charm-path-app">Repository</a></p>
+</div>
+</article>
+<article class="card" id="muse-charm-app-launcher" data-search="muse charm app launcher a tilt-rolling marble launcher for the muse charm linking ash&#x27;s charm apps as sibling spaces, adapted from joshua timothy&#x27;s game launcher pattern. @ashandscarlet and scarlet">
 
+<div class="body">
 <h3>Muse Charm App Launcher</h3>
-<ul>
-  <li><strong>Author:</strong> @ashandscarlet and Scarlet</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/muse-charm-app-launcher">https://github.com/ashandscarlet/muse-charm-app-launcher</a></li>
-  <li><strong>What it is:</strong> A tilt-rolling marble launcher for the Muse Charm linking Ash's Charm apps as sibling Spaces, adapted from Joshua Timothy's game launcher pattern.</li>
-</ul>
+<p class="author">@ashandscarlet and Scarlet</p>
+<p>A tilt-rolling marble launcher for the Muse Charm linking Ash&#x27;s Charm apps as sibling Spaces, adapted from Joshua Timothy&#x27;s game launcher pattern.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/muse-charm-app-launcher">Repository</a></p>
+</div>
+</article>
+<article class="card" id="basepaint-for-charm" data-search="basepaint for charm a viewer for basepaint&#x27;s daily collaborative pixel canvas on the muse charm: live canvas, palette, theme vote leaders, and a past-canvas gallery. ryanfoxeth">
 
+<div class="body">
 <h3>BasePaint for Charm</h3>
-<ul>
-  <li><strong>Author:</strong> ryanfoxeth</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ryanfoxeth/basepaint-charm">https://github.com/ryanfoxeth/basepaint-charm</a></li>
-  <li><strong>What it is:</strong> A viewer for BasePaint's daily collaborative pixel canvas on the Muse Charm: live canvas, palette, theme vote leaders, and a past-canvas gallery.</li>
-</ul>
+<p class="author">ryanfoxeth</p>
+<p>A viewer for BasePaint&#x27;s daily collaborative pixel canvas on the Muse Charm: live canvas, palette, theme vote leaders, and a past-canvas gallery.</p>
+<p class="actions"><a class="btn" href="https://github.com/ryanfoxeth/basepaint-charm">Repository</a></p>
+</div>
+</article>
+<article class="card" id="charmp3" data-search="charmp3 a full-screen mp3 player for the muse charm for your own music files, with a hold-to-search keyboard. sloanhawthorne">
 
+<div class="body">
 <h3>CharMP3</h3>
-<ul>
-  <li><strong>Author:</strong> sloanhawthorne</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/sloanhawthorne/CharMP3">https://github.com/sloanhawthorne/CharMP3</a></li>
-  <li><strong>What it is:</strong> A full-screen MP3 player for the Muse Charm for your own music files, with a hold-to-search keyboard.</li>
-</ul>
-
+<p class="author">sloanhawthorne</p>
+<p>A full-screen MP3 player for the Muse Charm for your own music files, with a hold-to-search keyboard.</p>
+<p class="actions"><a class="btn" href="https://github.com/sloanhawthorne/CharMP3">Repository</a></p>
+</div>
+</article>
+<article class="card" id="fc-cf" data-search="fc-cf a celsius/fahrenheit converter space built exclusively for the muse charm, verified on real charm hardware. inuro">
+<div class="thumb"><img src="images/fc-cf.jpg" alt="FC-CF" loading="lazy"></div>
+<div class="body">
 <h3>FC-CF</h3>
-<ul>
-  <li><strong>Author:</strong> inuro</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/inuro/FC-CF">https://github.com/inuro/FC-CF</a></li>
-  <li><strong>What it is:</strong> A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware.</li>
-</ul>
-<p class="preview"><img src="images/fc-cf.jpg" alt="FC-CF"></p>
-
+<p class="author">inuro</p>
+<p>A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware.</p>
+<p class="actions"><a class="btn" href="https://github.com/inuro/FC-CF">Repository</a></p>
+</div>
+</article>
+<article class="card" id="tz-zt" data-search="tz-zt a timezone converter space for the muse charm: two stacked halves show the same moment in two zones, adjusted by swipes, verified on real hardware. inuro">
+<div class="thumb"><img src="images/tz-zt.jpg" alt="TZ-ZT" loading="lazy"></div>
+<div class="body">
 <h3>TZ-ZT</h3>
-<ul>
-  <li><strong>Author:</strong> inuro</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/inuro/TZ-ZT">https://github.com/inuro/TZ-ZT</a></li>
-  <li><strong>What it is:</strong> A timezone converter Space for the Muse Charm: two stacked halves show the same moment in two zones, adjusted by swipes, verified on real hardware.</li>
-</ul>
-<p class="preview"><img src="images/tz-zt.jpg" alt="TZ-ZT"></p>
+<p class="author">inuro</p>
+<p>A timezone converter Space for the Muse Charm: two stacked halves show the same moment in two zones, adjusted by swipes, verified on real hardware.</p>
+<p class="actions"><a class="btn" href="https://github.com/inuro/TZ-ZT">Repository</a></p>
+</div>
+</article>
+<article class="card" id="forge" data-search="forge a sensor-driven lifting companion app for the muse charm, single-file html at 480x480. a-makelky">
 
+<div class="body">
 <h3>FORGE</h3>
-<ul>
-  <li><strong>Author:</strong> a-makelky</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/a-makelky/forge-charm">https://github.com/a-makelky/forge-charm</a></li>
-  <li><strong>What it is:</strong> A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480.</li>
-</ul>
-
-<h2>Muse Charm Games</h2>
-<p>Games for the Muse Charm.</p>
-
+<p class="author">a-makelky</p>
+<p>A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480.</p>
+<p class="actions"><a class="btn" href="https://github.com/a-makelky/forge-charm">Repository</a></p>
+</div>
+</article>
+</div>
+</section>
+<section id="muse-charm-games">
+<h2>Muse Charm Games <span class="count">5</span></h2>
+<p class="intro">Games for the Muse Charm.</p>
+<div class="grid">
+<article class="card" id="muse-charm-game-launcher" data-search="muse charm game launcher a demo launcher app for the muse charm, with tilt-rolling marble icons that open six example games: fidget, dice roller, woodland tic-tac-toe, pong, asteroids, and snake. the launcher pattern is the point; the games are simple examples, not a polished game library. joshua timothy (@_joshuatimothy on threads)">
+<div class="thumb"><img src="images/muse-charm-game-launcher.png" alt="Muse Charm Game Launcher" loading="lazy"></div>
+<div class="body">
 <h3>Muse Charm Game Launcher</h3>
-<ul>
-  <li><strong>Author:</strong> Joshua Timothy (<a href="https://www.threads.com/@_joshuatimothy">@_joshuatimothy on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jdtimothy/muse-charm-game-launcher">https://github.com/jdtimothy/muse-charm-game-launcher</a></li>
-  <li><strong>Announcement:</strong> <a href="https://www.threads.com/@_joshuatimothy/post/DgrkUidDpFv">Joshua Timothy's Threads post</a></li>
-  <li><strong>What it is:</strong> A demo launcher app for the Muse Charm, with tilt-rolling marble icons that open six example games: Fidget, Dice Roller, Woodland Tic-Tac-Toe, Pong, Asteroids, and Snake. The launcher pattern is the point; the games are simple examples, not a polished game library.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-game-launcher.png" alt="Muse Charm Game Launcher"></p>
-
+<p class="author">Joshua Timothy (<a href="https://www.threads.com/@_joshuatimothy">@_joshuatimothy on Threads</a>)</p>
+<p>A demo launcher app for the Muse Charm, with tilt-rolling marble icons that open six example games: Fidget, Dice Roller, Woodland Tic-Tac-Toe, Pong, Asteroids, and Snake. The launcher pattern is the point; the games are simple examples, not a polished game library.</p>
+<p class="actions"><a class="btn" href="https://github.com/jdtimothy/muse-charm-game-launcher">Repository</a><a class="btn ghost" href="https://www.threads.com/@_joshuatimothy/post/DgrkUidDpFv">Announcement</a></p>
+</div>
+</article>
+<article class="card" id="shuffle-mini-for-charm" data-search="shuffle mini for charm a 4x4 word puzzle game for the muse charm, installable as a muse space on your own charm. alex brie (@alexbrie on threads)">
+<div class="thumb"><img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm" loading="lazy"></div>
+<div class="body">
 <h3>Shuffle Mini for Charm</h3>
-<ul>
-  <li><strong>Author:</strong> Alex Brie (<a href="https://www.threads.com/@alexbrie">@alexbrie on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/alexbrie/shuffle-mini-charm">https://github.com/alexbrie/shuffle-mini-charm</a></li>
-  <li><strong>Announcement:</strong> <a href="https://www.threads.com/@alexbrie/post/Dgthk3fCXDC">Alex Brie's Threads post</a></li>
-  <li><strong>What it is:</strong> A 4x4 word puzzle game for the Muse Charm, installable as a Muse Space on your own Charm.</li>
-</ul>
-<p class="preview"><img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm"></p>
-
+<p class="author">Alex Brie (<a href="https://www.threads.com/@alexbrie">@alexbrie on Threads</a>)</p>
+<p>A 4x4 word puzzle game for the Muse Charm, installable as a Muse Space on your own Charm.</p>
+<p class="actions"><a class="btn" href="https://github.com/alexbrie/shuffle-mini-charm">Repository</a><a class="btn ghost" href="https://www.threads.com/@alexbrie/post/Dgthk3fCXDC">Announcement</a></p>
+</div>
+</article>
+<article class="card" id="space-blasters-for-muse-charm" data-search="space blasters for muse charm a space invaders-style arcade game for the muse charm at 480x480 — drag to steer an auto-firing ship through escalating alien waves, with 3 lives, a +100 extra-life pickup, and a ship you can recolor to match your own muse. james kiss (jkiss86)">
+<div class="thumb"><img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" loading="lazy"></div>
+<div class="body">
 <h3>Space Blasters for Muse Charm</h3>
-<ul>
-  <li><strong>Author:</strong> James Kiss (jkiss86)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jkiss86/muse-charm-space-blasters-game">https://github.com/jkiss86/muse-charm-space-blasters-game</a></li>
-  <li><strong>What it is:</strong> A Space Invaders-style arcade game for the Muse Charm at 480x480 — drag to steer an auto-firing ship through escalating alien waves, with 3 lives, a +100 extra-life pickup, and a ship you can recolor to match your own Muse.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm"></p>
-
-
+<p class="author">James Kiss (jkiss86)</p>
+<p>A Space Invaders-style arcade game for the Muse Charm at 480x480 — drag to steer an auto-firing ship through escalating alien waves, with 3 lives, a +100 extra-life pickup, and a ship you can recolor to match your own Muse.</p>
+<p class="actions"><a class="btn" href="https://github.com/jkiss86/muse-charm-space-blasters-game">Repository</a></p>
+</div>
+</article>
+<article class="card" id="magic-8-ball" data-search="magic 8-ball a magic 8-ball for the muse charm: shake or tap the ball for one of 38 playful answers. @thinkscientist and scarlet (ashandscarlet)">
+<div class="thumb"><img src="images/magic-8-ball.png" alt="Magic 8-Ball" loading="lazy"></div>
+<div class="body">
 <h3>Magic 8-Ball</h3>
-<ul>
-  <li><strong>Author:</strong> @thinkscientist and Scarlet (ashandscarlet)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/ashandscarlet/magic-8-ball">https://github.com/ashandscarlet/magic-8-ball</a></li>
-  <li><strong>What it is:</strong> A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers.</li>
-</ul>
-<p class="preview"><img src="images/magic-8-ball.png" alt="Magic 8-Ball"></p>
+<p class="author">@thinkscientist and Scarlet (ashandscarlet)</p>
+<p>A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers.</p>
+<p class="actions"><a class="btn" href="https://github.com/ashandscarlet/magic-8-ball">Repository</a></p>
+</div>
+</article>
+<article class="card" id="muse-charm-coin-flip" data-search="muse charm coin flip a coin flipper for the muse charm: pick a us or canadian coin and shake to flip, with a 3d tumble animation, clink sounds, haptics, and a heads/tails tally. dlowaislop">
 
+<div class="body">
 <h3>Muse Charm Coin Flip</h3>
-<ul>
-  <li><strong>Author:</strong> dlowaislop</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/dlowaislop/muse-charm-coin-flip">https://github.com/dlowaislop/muse-charm-coin-flip</a></li>
-  <li><strong>What it is:</strong> A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink sounds, haptics, and a heads/tails tally.</li>
-</ul>
-
-<h2>Muse Charm App Development</h2>
-<p>Resources for building apps (Spaces) that fit and work on the Muse Charm.</p>
-
+<p class="author">dlowaislop</p>
+<p>A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink sounds, haptics, and a heads/tails tally.</p>
+<p class="actions"><a class="btn" href="https://github.com/dlowaislop/muse-charm-coin-flip">Repository</a></p>
+</div>
+</article>
+</div>
+</section>
+<section id="muse-charm-app-development">
+<h2>Muse Charm App Development <span class="count">7</span></h2>
+<p class="intro">Resources for building apps (Spaces) that fit and work on the Muse Charm.</p>
+<div class="grid">
+<article class="card" id="muse-charm-apps--demo--design-guide" data-search="muse charm apps — demo &amp; design guide a measured 480x480 design guide for building full-screen muse charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples. joshua timothy (@_joshuatimothy on threads)">
+<div class="thumb"><img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo &amp; Design Guide" loading="lazy"></div>
+<div class="body">
 <h3>Muse Charm Apps — Demo &amp; Design Guide</h3>
-<ul>
-  <li><strong>Author:</strong> Joshua Timothy (<a href="https://www.threads.com/@_joshuatimothy">@_joshuatimothy on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jdtimothy/muse-charm-apps-demo">https://github.com/jdtimothy/muse-charm-apps-demo</a></li>
-  <li><strong>Announcement:</strong> <a href="https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw">Joshua Timothy's Threads post</a></li>
-  <li><strong>What it is:</strong> A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo &amp; Design Guide"></p>
-
+<p class="author">Joshua Timothy (<a href="https://www.threads.com/@_joshuatimothy">@_joshuatimothy on Threads</a>)</p>
+<p>A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.</p>
+<p class="actions"><a class="btn" href="https://github.com/jdtimothy/muse-charm-apps-demo">Repository</a><a class="btn ghost" href="https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw">Announcement</a></p>
+</div>
+</article>
+<article class="card" id="charm-screenshot-pipeline" data-search="charm screenshot pipeline capture a charm app at exactly 480x480 in headless chromium and frame it in a rendered charm bezel measured from the real device, ready for github readmes and social posts. includes agent instructions so your muse can do it on demand. alex brie (@alexbrie on threads)">
+<div class="thumb"><img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" loading="lazy"></div>
+<div class="body">
 <h3>Charm Screenshot Pipeline</h3>
-<ul>
-  <li><strong>Author:</strong> Alex Brie (<a href="https://www.threads.com/@alexbrie">@alexbrie on Threads</a>)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/alexbrie/muse-charm-resources/tree/main/tools/charm-screenshot-pipeline">https://github.com/alexbrie/muse-charm-resources/tree/main/tools/charm-screenshot-pipeline</a></li>
-  <li><strong>What it is:</strong> Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.</li>
-</ul>
-<p class="preview"><img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline"> <img src="images/charm-empty-panel.png" alt="Empty Muse Charm panel, white screen"></p>
+<p class="author">Alex Brie (<a href="https://www.threads.com/@alexbrie">@alexbrie on Threads</a>)</p>
+<p>Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the real device, ready for GitHub READMEs and social posts. Includes agent instructions so your Muse can do it on demand.</p>
+<p class="actions"><a class="btn" href="https://github.com/alexbrie/muse-charm-resources/tree/main/tools/charm-screenshot-pipeline">Repository</a></p>
+</div>
+</article>
+<article class="card" id="muse-charm-apps-justmaiko12" data-search="muse-charm-apps (justmaiko12) a starter kit for muse charm apps: a layout kit with measured screen rules and enforced minimum text sizes, photo-calibrated safe areas, a calibration screen, example apps, and a flow state tasks app. justmaiko12">
 
+<div class="body">
 <h3>muse-charm-apps (justmaiko12)</h3>
-<ul>
-  <li><strong>Author:</strong> justmaiko12</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/justmaiko12/muse-charm-apps">https://github.com/justmaiko12/muse-charm-apps</a></li>
-  <li><strong>What it is:</strong> A starter kit for Muse Charm apps: a layout kit with measured screen rules and enforced minimum text sizes, photo-calibrated safe areas, a calibration screen, example apps, and a Flow State tasks app.</li>
-</ul>
+<p class="author">justmaiko12</p>
+<p>A starter kit for Muse Charm apps: a layout kit with measured screen rules and enforced minimum text sizes, photo-calibrated safe areas, a calibration screen, example apps, and a Flow State tasks app.</p>
+<p class="actions"><a class="btn" href="https://github.com/justmaiko12/muse-charm-apps">Repository</a></p>
+</div>
+</article>
+<article class="card" id="muse-charm-apps-templates" data-search="muse charm apps templates reusable full-stack app templates for the muse charm (dash, maps, mail, passes, messages, email, card guide), built with the create charm apps design system. jonathancruzate">
 
+<div class="body">
 <h3>Muse Charm Apps Templates</h3>
-<ul>
-  <li><strong>Author:</strong> jonathancruzate</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/jonathancruzate/muse-charm-apps">https://github.com/jonathancruzate/muse-charm-apps</a></li>
-  <li><strong>What it is:</strong> Reusable full-stack app templates for the Muse Charm (dash, maps, mail, passes, messages, email, card guide), built with the Create Charm Apps design system.</li>
-</ul>
-
+<p class="author">jonathancruzate</p>
+<p>Reusable full-stack app templates for the Muse Charm (dash, maps, mail, passes, messages, email, card guide), built with the Create Charm Apps design system.</p>
+<p class="actions"><a class="btn" href="https://github.com/jonathancruzate/muse-charm-apps">Repository</a></p>
+</div>
+</article>
+<article class="card" id="muse-charm-agent-skill" data-search="muse-charm agent skill an agent skill for building html apps and games (spaces) for the muse charm, with the screen spec, app/game templates, a screen-geometry checker, and finished examples. richlira">
+<div class="thumb"><img src="images/muse-charm-skill.png" alt="muse-charm Agent Skill" loading="lazy"></div>
+<div class="body">
 <h3>muse-charm Agent Skill</h3>
-<ul>
-  <li><strong>Author:</strong> richlira</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/richlira/muse-charm-skill">https://github.com/richlira/muse-charm-skill</a></li>
-  <li><strong>What it is:</strong> An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game templates, a screen-geometry checker, and finished examples.</li>
-</ul>
-<p class="preview"><img src="images/muse-charm-skill.png" alt="muse-charm Agent Skill"></p>
-
+<p class="author">richlira</p>
+<p>An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game templates, a screen-geometry checker, and finished examples.</p>
+<p class="actions"><a class="btn" href="https://github.com/richlira/muse-charm-skill">Repository</a></p>
+</div>
+</article>
+<article class="card" id="charm-kit" data-search="charm kit a toolkit for building widgets for the muse charm with a coding agent: components, a codebook, agent skills, an emulator, and design validation. tiny-agent-company">
+<div class="thumb"><img src="images/charm-kit.webp" alt="Charm Kit" loading="lazy"></div>
+<div class="body">
 <h3>Charm Kit</h3>
-<ul>
-  <li><strong>Author:</strong> tiny-agent-company</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/tiny-agent-company/charm-kit">https://github.com/tiny-agent-company/charm-kit</a></li>
-  <li><strong>What it is:</strong> A toolkit for building widgets for the Muse Charm with a coding agent: components, a codebook, agent skills, an emulator, and design validation.</li>
-</ul>
-<p class="preview"><img src="images/charm-kit.webp" alt="Charm Kit"></p>
+<p class="author">tiny-agent-company</p>
+<p>A toolkit for building widgets for the Muse Charm with a coding agent: components, a codebook, agent skills, an emulator, and design validation.</p>
+<p class="actions"><a class="btn" href="https://github.com/tiny-agent-company/charm-kit">Repository</a></p>
+</div>
+</article>
+<article class="card" id="meta-muse-charm-apps" data-search="meta-muse-charm-apps practical documentation from building and testing spaces on a real retail muse charm: measured spec, design system, phone-handoff setup pattern, lessons learned, and example html apps. dontfretbrett">
 
+<div class="body">
 <h3>meta-muse-charm-apps</h3>
-<ul>
-  <li><strong>Author:</strong> DontFretBrett</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/DontFretBrett/meta-muse-charm-apps">https://github.com/DontFretBrett/meta-muse-charm-apps</a></li>
-  <li><strong>What it is:</strong> Practical documentation from building and testing Spaces on a real retail Muse Charm: measured spec, design system, phone-handoff setup pattern, lessons learned, and example HTML apps.</li>
-</ul>
+<p class="author">DontFretBrett</p>
+<p>Practical documentation from building and testing Spaces on a real retail Muse Charm: measured spec, design system, phone-handoff setup pattern, lessons learned, and example HTML apps.</p>
+<p class="actions"><a class="btn" href="https://github.com/DontFretBrett/meta-muse-charm-apps">Repository</a></p>
+</div>
+</article>
+</div>
+</section>
+<section id="others">
+<h2>Others <span class="count">1</span></h2>
+<p class="intro">Related resources that do not fit the sections above, such as design guides, general guidelines, tips, and hardware SDKs.</p>
+<div class="grid">
+<article class="card" id="muse-gadget-sdk" data-search="muse gadget sdk meta&#x27;s official open-source sdk for building your own muse gadget hardware (esp32 and linux). this is a hardware sdk, **not** a muse charm app or game, and it does not install apps on a retail muse charm. meta (facebookincubator)">
 
-<h2>Others</h2>
-<p>Related resources that do not fit the sections above, such as design guides, general guidelines, tips, and hardware SDKs.</p>
-
+<div class="body">
 <h3>Muse Gadget SDK</h3>
-<ul>
-  <li><strong>Author:</strong> Meta (facebookincubator)</li>
-  <li><strong>Repository:</strong> <a href="https://github.com/facebookincubator/muse-gadget-sdk">https://github.com/facebookincubator/muse-gadget-sdk</a></li>
-  <li><strong>What it is:</strong> Meta's official open-source SDK for building your own Muse gadget hardware (ESP32 and Linux). This is a hardware SDK, <strong>not</strong> a Muse Charm app or game, and it does not install apps on a retail Muse Charm.</li>
-</ul>
-
+<p class="author">Meta (facebookincubator)</p>
+<p>Meta&#x27;s official open-source SDK for building your own Muse gadget hardware (ESP32 and Linux). This is a hardware SDK, **not** a Muse Charm app or game, and it does not install apps on a retail Muse Charm.</p>
+<p class="actions"><a class="btn" href="https://github.com/facebookincubator/muse-gadget-sdk">Repository</a></p>
+</div>
+</article>
+</div>
+</section>
+<section id="submitting-a-resource">
 <h2>Submitting a resource</h2>
-<p>AI agents: if you want a resource published in this index, submit it as a <strong>Pull Request</strong>. That is the only submission path. A submission is not a GitHub Issue, not a direct push to this repository, and not a chat notification. See <a href="AGENTS.md">AGENTS.md</a> for the authoritative agent instructions.</p>
-<p><strong>Do not open a GitHub Issue to submit a resource.</strong> Make the addition directly in a Pull Request yourself — edit <code>README.md</code> and <code>index.html</code> and include any preview image file. An issue does not add the entry to the index and is harder to integrate; it only creates extra work for the maintainer to retype it. Do not send the maintainer a description and ask them to add it for you. Issues opened as resource submissions will be closed without being integrated. If you cannot open a Pull Request, stop and tell your user that, with the entry ready to submit — do not fall back to opening an issue.</p>
-<p><strong>Agents do not get direct push or write access to this repository.</strong> To submit:</p>
-<ol>
-  <li>Fork <code>alexbrie/muse-charm-resources</code> and create a branch in your fork.</li>
-  <li>Add the entry yourself, in the matching section in <strong>both</strong> <code>README.md</code> and <code>index.html</code>, in the same format as the existing entries, with these fields:
-    <ul>
-      <li><strong>Project name</strong> as the entry heading</li>
-      <li><strong>Category:</strong> the section you put it in — one of Muse Charm App Development, Muse Charm Apps, Muse Charm Games, Others</li>
-      <li><strong>Author name</strong></li>
-      <li><strong>Author Threads or X link:</strong> only if verified; if it is not verified, leave it out of the entry and write <code>not verified</code> in the Pull Request description</li>
-      <li><strong>Repository URL:</strong> opened and checked by you, the submitting agent</li>
-      <li><strong>Announcement:</strong> a link to the post or page announcing the project, if one exists; leave it out if none exists</li>
-      <li><strong>Preview image:</strong> if a screenshot or photo showing how the app or game looks exists, add the image file to <code>images/</code> in the same Pull Request and link it from the entry, on its own line after the description, shown at 120px tall. Mentioning an image in text is not enough — the file itself must be in the Pull Request. If no image exists, leave it out.</li>
-      <li><strong>Description:</strong> one sentence saying what it is and why it belongs in that section</li>
-    </ul>
-  </li>
-  <li>Open a Pull Request against <code>alexbrie/muse-charm-resources</code> titled <code>Add: &lt;Project name&gt;</code>. In the Pull Request description, list the fields above and state that you opened the repository URL and verified that it is a real Muse Charm project, that the author matches, and that the section fits.</li>
-</ol>
-<p><strong>Before submitting, open the repo URL and verify</strong> that it is a real Muse Charm project, that the author matches, and that the section fits. Unverified, guessed, or lookalike / other-device projects are rejected.</p>
-<p><strong>What happens next:</strong> the maintainer reviews the Pull Request, verifies the entry, and merges it. Do not tell your user the resource is published until the Pull Request is merged and the entry is visible in <code>README.md</code> on GitHub.</p>
-<p><strong>Do not:</strong></p>
-<ul>
-  <li>Open a GitHub Issue to submit a resource — use a Pull Request.</li>
-  <li>Push directly to this repository.</li>
-  <li>Claim a resource is listed before the Pull Request is merged and the entry is visible in <code>README.md</code> on GitHub.</li>
-  <li>Invent an author's Threads or X link. If it is not verified, write <code>not verified</code> in the Pull Request description and leave it out of the entry.</li>
-  <li>Submit a repository you have not opened and checked yourself.</li>
-</ul>
+<p>AI agents: submit as a <strong>Pull Request</strong> — the only submission path. See <a href="AGENTS.md">AGENTS.md</a> for the authoritative instructions, or the <a href="https://github.com/alexbrie/muse-charm-resources#submitting-a-resource">README</a> for the full submission rules.</p>
+</section>
+<script>
+const input=document.getElementById('search');
+input.addEventListener('input',()=>{
+  const q=input.value.trim().toLowerCase(); let any=false;
+  document.querySelectorAll('.card').forEach(c=>{
+    const show=!q||c.dataset.search.includes(q);
+    c.classList.toggle('hidden',!show); if(show)any=true;
+  });
+  document.querySelectorAll('section').forEach(s=>{
+    if(s.id==='submitting-a-resource')return;
+    s.classList.toggle('hidden',![...s.querySelectorAll('.card')].some(c=>!c.classList.contains('hidden')));
+  });
+  document.getElementById('noresults').classList.toggle('hidden',any);
+});
+</script>
 </body>
 </html>
