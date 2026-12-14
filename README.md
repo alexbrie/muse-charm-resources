@@ -22,30 +22,30 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 |---|---|---|---|
 | <img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App" height="48"> | [Muse Charm Language Learning App](#muse-charm-language-learning-app) | A Duolingo-like language learning app template for the Muse Charm, at 480x480, with grammar-first lessons, quizzes,… | Alex Brie (@alexbrie on Threads) |
 | <img src="images/muse-charm-particle-zen.png" alt="Charming Particles" height="48"> | [Charming Particles](#charming-particles) | A particle simulator for the Muse Charm with a Zen breathing mode  | Alex Brie (@alexbrie on Threads) |
-| <img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="48"> | [Reading Focus Timer for Muse Charm](#reading-focus-timer-for-muse-charm) | A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border… | James Kiss (jkiss86) |
-| <img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="48"> | [Flashlight for Muse Charm](#flashlight-for-muse-charm) | A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles  | James Kiss (jkiss86) |
-| <img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm" height="48"> | [Pocket Dice for Muse Charm](#pocket-dice-for-muse-charm) | A dice roller for the Muse Charm at 480x480  | James Kiss (jkiss86) |
+| <img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="48"> | [Reading Focus Timer for Muse Charm](#reading-focus-timer-for-muse-charm) | A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border… | James Kiss (@juststart on Threads) |
+| <img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="48"> | [Flashlight for Muse Charm](#flashlight-for-muse-charm) | A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles  | James Kiss (@juststart on Threads) |
+| <img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm" height="48"> | [Pocket Dice for Muse Charm](#pocket-dice-for-muse-charm) | A dice roller for the Muse Charm at 480x480  | James Kiss (@juststart on Threads) |
 | <img src="images/pocket-watch.png" alt="Pocket Watch" height="48"> | [Pocket Watch](#pocket-watch) | A full-screen classical pocket-watch face for the Muse Charm, with Roman numerals, a small-seconds sub-dial, and a… | @thinkscientist and Scarlet, his Muse (ashandscarlet) |
-| <img src="images/charm-chat.jpg" alt="Charm Chat" height="48"> | [Charm Chat](#charm-chat) | A chat app for the Muse Charm that runs a small language model (LFM2.5-350M) entirely on-device, with a custom Charm… | Joshua Timothy (@_joshuatimothy on Threads) |
+| <img src="images/charm-chat.jpg" alt="Charm Chat" height="48"> | [Charm Chat](#charm-chat) | A chat app for the Muse Charm that runs a small language model (LFM2.5-350M) entirely on-device, with a custom Charm… | Joshua Timothy (@_joshuatimothy on Threads, @_JoshuaTimothy on X) |
 | <img src="images/calm-down.png" alt="Calm Down" height="48"> | [Calm Down](#calm-down) | A calm-down button for the Muse Charm: tap when overwhelmed for one of 36 calming statements over a dusk scene with… | @thinkscientist and Scarlet (ashandscarlet) |
 | <img src="images/meeting-phrase-generator.png" alt="Meeting Phrase Generator" height="48"> | [Meeting Phrase Generator](#meeting-phrase-generator) | Tap anywhere on the Muse Charm for a meaningless corporate meeting phrase, commitment 0% | @thinkscientist and Scarlet (ashandscarlet) |
 | <img src="images/stock-tracker.png" alt="Stock Tracker" height="48"> | [Stock Tracker](#stock-tracker) | A stock watchlist board for the Muse Charm with price, day change, and sparklines | @thinkscientist and Scarlet (ashandscarlet) |
 | <img src="images/macro-tracker.png" alt="Macro Tracker" height="48"> | [Macro Tracker](#macro-tracker) | A daily macro tracker for the Muse Charm | @thinkscientist and Scarlet (ashandscarlet) |
 | <img src="images/muse-charm-path-app.png" alt="Grove Street PATH Departures" height="48"> | [Grove Street PATH Departures](#grove-street-path-departures) | A live PATH rail departures board for the Muse Charm, from the Port Authority real-time feed, with a nearest-station… | @thinkscientist and Scarlet (ashandscarlet) |
 |  | [Muse Charm App Launcher](#muse-charm-app-launcher) | A tilt-rolling marble launcher for the Muse Charm linking Ash's Charm apps as sibling Spaces, adapted from Joshua… | @ashandscarlet and Scarlet |
-|  | [BasePaint for Charm](#basepaint-for-charm) | A viewer for BasePaint's daily collaborative pixel canvas on the Muse Charm | ryanfoxeth |
+|  | [BasePaint for Charm](#basepaint-for-charm) | A viewer for BasePaint's daily collaborative pixel canvas on the Muse Charm | ryanfoxeth (@ryanfoxeth on X) |
 |  | [CharMP3](#charmp3) | A full-screen MP3 player for the Muse Charm for your own music files, with a hold-to-search keyboard | sloanhawthorne |
-| <img src="images/fc-cf.jpg" alt="FC-CF" height="48"> | [FC-CF](#fc-cf) | A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware | inuro |
-| <img src="images/tz-zt.jpg" alt="TZ-ZT" height="48"> | [TZ-ZT](#tz-zt) | A timezone converter Space for the Muse Charm | inuro |
-|  | [FORGE](#forge) | A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480 | a-makelky |
+| <img src="images/fc-cf.jpg" alt="FC-CF" height="48"> | [FC-CF](#fc-cf) | A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware | inuro (@inuro on X) |
+| <img src="images/tz-zt.jpg" alt="TZ-ZT" height="48"> | [TZ-ZT](#tz-zt) | A timezone converter Space for the Muse Charm | inuro (@inuro on X) |
+|  | [FORGE](#forge) | A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480 | Aaron Makelky (@theaaron on X) |
 
 ### Muse Charm Games
 
 | Preview | Project | What it is | Author |
 |---|---|---|---|
-| <img src="images/muse-charm-game-launcher.png" alt="Muse Charm Game Launcher" height="48"> | [Muse Charm Game Launcher](#muse-charm-game-launcher) | A demo launcher app for the Muse Charm, with tilt-rolling marble icons that open six example games | Joshua Timothy (@_joshuatimothy on Threads) |
+| <img src="images/muse-charm-game-launcher.png" alt="Muse Charm Game Launcher" height="48"> | [Muse Charm Game Launcher](#muse-charm-game-launcher) | A demo launcher app for the Muse Charm, with tilt-rolling marble icons that open six example games | Joshua Timothy (@_joshuatimothy on Threads, @_JoshuaTimothy on X) |
 | <img src="images/shuffle-mini-charm.png" alt="Shuffle Mini for Charm" height="48"> | [Shuffle Mini for Charm](#shuffle-mini-for-charm) | A 4x4 word puzzle game for the Muse Charm, installable as a Muse Space on your own Charm | Alex Brie (@alexbrie on Threads) |
-| <img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="48"> | [Space Blasters for Muse Charm](#space-blasters-for-muse-charm) | A Space Invaders-style arcade game for the Muse Charm at 480x480  | James Kiss (jkiss86) |
+| <img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="48"> | [Space Blasters for Muse Charm](#space-blasters-for-muse-charm) | A Space Invaders-style arcade game for the Muse Charm at 480x480  | James Kiss (@juststart on Threads) |
 | <img src="images/magic-8-ball.png" alt="Magic 8-Ball" height="48"> | [Magic 8-Ball](#magic-8-ball) | A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers | @thinkscientist and Scarlet (ashandscarlet) |
 |  | [Muse Charm Coin Flip](#muse-charm-coin-flip) | A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink… | dlowaislop |
 
@@ -53,13 +53,13 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 
 | Preview | Project | What it is | Author |
 |---|---|---|---|
-| <img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo & Design Guide" height="48"> | [Muse Charm Apps — Demo & Design Guide](#muse-charm-apps--demo--design-guide) | A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch,… | Joshua Timothy (@_joshuatimothy on Threads) |
+| <img src="images/muse-charm-apps-demo.png" alt="Muse Charm Apps — Demo & Design Guide" height="48"> | [Muse Charm Apps — Demo & Design Guide](#muse-charm-apps--demo--design-guide) | A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch,… | Joshua Timothy (@_joshuatimothy on Threads, @_JoshuaTimothy on X) |
 | <img src="images/charm-screenshot-pipeline.png" alt="Charm Screenshot Pipeline" height="48"> | [Charm Screenshot Pipeline](#charm-screenshot-pipeline) | Capture a Charm app at exactly 480x480 in headless Chromium and frame it in a rendered Charm bezel measured from the… | Alex Brie (@alexbrie on Threads) |
 |  | [muse-charm-apps (justmaiko12)](#muse-charm-apps-justmaiko12) | A starter kit for Muse Charm apps: a layout kit with measured screen rules and enforced minimum text sizes,… | justmaiko12 |
 |  | [Muse Charm Apps Templates](#muse-charm-apps-templates) | Reusable full-stack app templates for the Muse Charm (dash, maps, mail, passes, messages, email, card guide), built… | jonathancruzate |
-| <img src="images/muse-charm-skill.png" alt="muse-charm Agent Skill" height="48"> | [muse-charm Agent Skill](#muse-charm-agent-skill) | An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game… | richlira |
+| <img src="images/muse-charm-skill.png" alt="muse-charm Agent Skill" height="48"> | [muse-charm Agent Skill](#muse-charm-agent-skill) | An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game… | Ricardo Lira (@soyrichlira on X) |
 | <img src="images/charm-kit.webp" alt="Charm Kit" height="48"> | [Charm Kit](#charm-kit) | A toolkit for building widgets for the Muse Charm with a coding agent | tiny-agent-company |
-|  | [meta-muse-charm-apps](#meta-muse-charm-apps) | Practical documentation from building and testing Spaces on a real retail Muse Charm | DontFretBrett |
+|  | [meta-muse-charm-apps](#meta-muse-charm-apps) | Practical documentation from building and testing Spaces on a real retail Muse Charm | Brett Sanders (@WontFretBrett on X) |
 
 ### Others
 
@@ -92,24 +92,27 @@ Apps for the Muse Charm.
 
 ### Reading Focus Timer for Muse Charm
 
-- **Author:** James Kiss (jkiss86)
+- **Author:** James Kiss ([@juststart on Threads](https://www.threads.com/@juststart))
 - **Repository:** https://github.com/jkiss86/muse-charm-reading-focus-timer
+- **Announcement:** [James Kiss's Threads post](https://www.threads.com/@juststart/post/Dgu4WbnBznj)
 - **What it is:** A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border that sweeps clockwise around the screen edge as time elapses.
 
 <img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="120">
 
 ### Flashlight for Muse Charm
 
-- **Author:** James Kiss (jkiss86)
+- **Author:** James Kiss ([@juststart on Threads](https://www.threads.com/@juststart))
 - **Repository:** https://github.com/jkiss86/muse-charm-flashlight
+- **Announcement:** [James Kiss's Threads post](https://www.threads.com/@juststart/post/Dg1ZRRNlm-V)
 - **What it is:** A simple Apple Watch-style flashlight for the Muse Charm, with two square tiles — a full-screen bright white light, and a softer red light that's easier on your eyes at night.
 
 <img src="images/muse-charm-flashlight.png" alt="Flashlight for Muse Charm" height="120">
 
 ### Pocket Dice for Muse Charm
 
-- **Author:** James Kiss (jkiss86)
+- **Author:** James Kiss ([@juststart on Threads](https://www.threads.com/@juststart))
 - **Repository:** https://github.com/jkiss86/muse-charm-dice-app
+- **Announcement:** [James Kiss's Threads post](https://www.threads.com/@juststart/post/Dg6hR3jlmiC)
 - **What it is:** A dice roller for the Muse Charm at 480x480 — a classic 2×d6 pair, the full D&D polyhedral set (d4, d6, d8, d10, d12, d20, and percentile d100) and a coin flip, with 12 dice finishes, synthesized table-roll sounds, and shake-to-roll.
 
 <img src="images/muse-charm-dice-app.png" alt="Pocket Dice for Muse Charm" height="120">
@@ -124,7 +127,7 @@ Apps for the Muse Charm.
 
 ### Charm Chat
 
-- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
+- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy), [@_JoshuaTimothy on X](https://x.com/_JoshuaTimothy))
 - **Repository:** https://github.com/jdtimothy/charm-chat
 - **What it is:** A chat app for the Muse Charm that runs a small language model (LFM2.5-350M) entirely on-device, with a custom Charm keyboard and offline use after the first download.
 
@@ -178,7 +181,7 @@ Apps for the Muse Charm.
 
 ### BasePaint for Charm
 
-- **Author:** ryanfoxeth
+- **Author:** ryanfoxeth ([@ryanfoxeth on X](https://x.com/ryanfoxeth))
 - **Repository:** https://github.com/ryanfoxeth/basepaint-charm
 - **What it is:** A viewer for BasePaint's daily collaborative pixel canvas on the Muse Charm: live canvas, palette, theme vote leaders, and a past-canvas gallery.
 
@@ -190,7 +193,7 @@ Apps for the Muse Charm.
 
 ### FC-CF
 
-- **Author:** inuro
+- **Author:** inuro ([@inuro on X](https://x.com/inuro))
 - **Repository:** https://github.com/inuro/FC-CF
 - **What it is:** A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware.
 
@@ -198,7 +201,7 @@ Apps for the Muse Charm.
 
 ### TZ-ZT
 
-- **Author:** inuro
+- **Author:** inuro ([@inuro on X](https://x.com/inuro))
 - **Repository:** https://github.com/inuro/TZ-ZT
 - **What it is:** A timezone converter Space for the Muse Charm: two stacked halves show the same moment in two zones, adjusted by swipes, verified on real hardware.
 
@@ -206,7 +209,7 @@ Apps for the Muse Charm.
 
 ### FORGE
 
-- **Author:** a-makelky
+- **Author:** Aaron Makelky ([@theaaron on X](https://x.com/theaaron))
 - **Repository:** https://github.com/a-makelky/forge-charm
 - **What it is:** A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480.
 
@@ -216,7 +219,7 @@ Games for the Muse Charm.
 
 ### Muse Charm Game Launcher
 
-- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
+- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy), [@_JoshuaTimothy on X](https://x.com/_JoshuaTimothy))
 - **Repository:** https://github.com/jdtimothy/muse-charm-game-launcher
 - **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgrkUidDpFv)
 - **What it is:** A demo launcher app for the Muse Charm, with tilt-rolling marble icons that open six example games: Fidget, Dice Roller, Woodland Tic-Tac-Toe, Pong, Asteroids, and Snake. The launcher pattern is the point; the games are simple examples, not a polished game library.
@@ -234,8 +237,9 @@ Games for the Muse Charm.
 
 ### Space Blasters for Muse Charm
 
-- **Author:** James Kiss (jkiss86)
+- **Author:** James Kiss ([@juststart on Threads](https://www.threads.com/@juststart))
 - **Repository:** https://github.com/jkiss86/muse-charm-space-blasters-game
+- **Announcement:** [James Kiss's Threads post](https://www.threads.com/@juststart/post/Dg4AMDtDs24)
 - **What it is:** A Space Invaders-style arcade game for the Muse Charm at 480x480 — drag to steer an auto-firing ship through escalating alien waves, with 3 lives, a +100 extra-life pickup, and a ship you can recolor to match your own Muse.
 
 <img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="120">
@@ -260,7 +264,7 @@ Resources for building apps (Spaces) that fit and work on the Muse Charm.
 
 ### Muse Charm Apps — Demo & Design Guide
 
-- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy))
+- **Author:** Joshua Timothy ([@_joshuatimothy on Threads](https://www.threads.com/@_joshuatimothy), [@_JoshuaTimothy on X](https://x.com/_JoshuaTimothy))
 - **Repository:** https://github.com/jdtimothy/muse-charm-apps-demo
 - **Announcement:** [Joshua Timothy's Threads post](https://www.threads.com/@_joshuatimothy/post/DgoM0NUmBPw)
 - **What it is:** A measured 480x480 design guide for building full-screen Muse Charm apps, covering safe zones and the camera notch, a sensor guide, and clean calculator, sensor-demo, and fidget examples.
@@ -289,7 +293,7 @@ Resources for building apps (Spaces) that fit and work on the Muse Charm.
 
 ### muse-charm Agent Skill
 
-- **Author:** richlira
+- **Author:** Ricardo Lira ([@soyrichlira on X](https://x.com/soyrichlira))
 - **Repository:** https://github.com/richlira/muse-charm-skill
 - **What it is:** An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game templates, a screen-geometry checker, and finished examples.
 
@@ -305,7 +309,7 @@ Resources for building apps (Spaces) that fit and work on the Muse Charm.
 
 ### meta-muse-charm-apps
 
-- **Author:** DontFretBrett
+- **Author:** Brett Sanders ([@WontFretBrett on X](https://x.com/WontFretBrett))
 - **Repository:** https://github.com/DontFretBrett/meta-muse-charm-apps
 - **What it is:** Practical documentation from building and testing Spaces on a real retail Muse Charm: measured spec, design system, phone-handoff setup pattern, lessons learned, and example HTML apps.
 
