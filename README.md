@@ -2,13 +2,13 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**45 resources:** 21 apps · 7 games · 8 app-development resources · 9 others
+**46 resources:** 22 apps · 7 games · 8 app-development resources · 9 others
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
 ## Contents
 
-- [Muse Charm Apps](#muse-charm-apps) (21)
+- [Muse Charm Apps](#muse-charm-apps) (22)
 - [Muse Charm Games](#muse-charm-games) (7)
 - [Muse Charm App Development](#muse-charm-app-development) (8)
 - [Others](#others) (9)
@@ -41,8 +41,15 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 |  | [Spanish Flashcards for Muse Charm](#spanish-flashcards-for-muse-charm) | Spanish flashcards for the Muse Charm: 10 levels, 132 cards, recorded pronunciation audio, tested on a real Charm | Francisco Saravia (frafrichile) |
 |  | [CharmTV](#charmtv) | Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and… | sloanhawthorne |
 |  | [Stuttering Support](#stuttering-support) | A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse… | Full Steam Ahead 365 |
+|  | [Charm TV Remote](#charm-tv-remote) | A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
 
-### Muse Charm Games
+#### Charm TV Remote
+
+- **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
+- **Repository:** https://github.com/cwknight/charm-tv-remote
+- **What it is:** A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge.
+
+## Muse Charm Games
 
 | Preview | Project | What it is | Author |
 |---|---|---|---|
