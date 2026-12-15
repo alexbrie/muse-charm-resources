@@ -2,16 +2,16 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**32 resources:** 19 apps · 5 games · 7 app-development resources · 1 other
+**45 resources:** 21 apps · 7 games · 8 app-development resources · 9 others
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
 ## Contents
 
-- [Muse Charm Apps](#muse-charm-apps) (19)
-- [Muse Charm Games](#muse-charm-games) (5)
-- [Muse Charm App Development](#muse-charm-app-development) (7)
-- [Others](#others) (1)
+- [Muse Charm Apps](#muse-charm-apps) (21)
+- [Muse Charm Games](#muse-charm-games) (7)
+- [Muse Charm App Development](#muse-charm-app-development) (8)
+- [Others](#others) (9)
 - [Submitting a resource](#submitting-a-resource)
 
 ## At a glance
@@ -39,6 +39,8 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/tz-zt.jpg" alt="TZ-ZT" height="48"> | [TZ-ZT](#tz-zt) | A timezone converter Space for the Muse Charm | inuro ([X](https://x.com/inuro)) |
 |  | [FORGE](#forge) | A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480 | Aaron Makelky ([X](https://x.com/theaaron)) |
 |  | [Spanish Flashcards for Muse Charm](#spanish-flashcards-for-muse-charm) | Spanish flashcards for the Muse Charm: 10 levels, 132 cards, recorded pronunciation audio, tested on a real Charm | Francisco Saravia (frafrichile) |
+|  | [CharmTV](#charmtv) | Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and… | sloanhawthorne |
+|  | [Stuttering Support](#stuttering-support) | A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse… | Full Steam Ahead 365 |
 
 ### Muse Charm Games
 
@@ -49,6 +51,8 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="48"> | [Space Blasters for Muse Charm](#space-blasters-for-muse-charm) | A Space Invaders-style arcade game for the Muse Charm at 480x480  | James Kiss ([Threads](https://www.threads.com/@juststart)) |
 | <img src="images/magic-8-ball.png" alt="Magic 8-Ball" height="48"> | [Magic 8-Ball](#magic-8-ball) | A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers | @thinkscientist and Scarlet (ashandscarlet) |
 |  | [Muse Charm Coin Flip](#muse-charm-coin-flip) | A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink… | dlowaislop |
+|  | [Muse Charm Games (auxiliary)](#muse-charm-games-auxiliary) | Seven small retro-style games vibe-coded for the Muse Charm with Muse itself: basketball shooting, bug… | auxiliary |
+|  | [Muse Arcade](#muse-arcade) | An arcade of 23 original reflex, timing, action, physics, and strategy games for the Muse Charm, installed… | BluNET Studio |
 
 ### Muse Charm App Development
 
@@ -61,12 +65,21 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/muse-charm-skill.png" alt="muse-charm Agent Skill" height="48"> | [muse-charm Agent Skill](#muse-charm-agent-skill) | An agent skill for building HTML apps and games (Spaces) for the Muse Charm, with the screen spec, app/game… | Ricardo Lira ([X](https://x.com/soyrichlira)) |
 | <img src="images/charm-kit.webp" alt="Charm Kit" height="48"> | [Charm Kit](#charm-kit) | A toolkit for building widgets for the Muse Charm with a coding agent | tiny-agent-company |
 |  | [meta-muse-charm-apps](#meta-muse-charm-apps) | Practical documentation from building and testing Spaces on a real retail Muse Charm | Brett Sanders ([X](https://x.com/WontFretBrett)) |
+|  | [Charm Polaroid](#charm-polaroid) | Turn a Muse Charm photo, or any JPEG or PNG, into a Polaroid print PNG through a public, no-key MCP… | Aaron Makelky ([X](https://x.com/theaaron)) |
 
 ### Others
 
 | Preview | Project | What it is | Author |
 |---|---|---|---|
 |  | [Muse Gadget SDK](#muse-gadget-sdk) | Meta's official open-source SDK for building your own Muse gadget hardware (ESP32 and Linux). This is a hardware… | Meta (facebookincubator) |
+|  | [PixelPlay](#pixelplay) | A method, not an app: Muse as a couch-friend hint-giver for TV games, watching through TV stills on a… | sloanhawthorne |
+|  | [Muse Charm as Your Phone](#muse-charm-as-your-phone) | A setup guide for using a Muse Charm as a voice-first front end to Muse, with a Mac mini at home doing the… | soothslayer |
+|  | [Muse Charm Mosaico](#muse-charm-mosaico) | An ESP-S31-Mosaico voice AI companion based on the Muse Gadget SDK: push-to-talk, Qwen text-to-speech,… | samyeei |
+|  | [Muse Charm for Waveshare ESP32-S3-RLCD-4.2](#muse-charm-for-waveshare-esp32-s3-rlcd-4-2) | A Muse voice gadget port for the Waveshare ESP32-S3-RLCD-4.2 reflective LCD board, based on the Muse… | EazyLee30 |
+|  | [musecharm (Windows)](#musecharm-windows) | A software Muse Charm for Windows: a Rust + wxWidgets gadget client for Muse. | serrebidev |
+|  | [OpenCharm](#opencharm) | An open-source version of the Muse Charm built on a modified Android smartwatch. DIY hardware, not a… | alexsludds |
+|  | [Muse Charm Specs](#muse-charm-specs) | Meta Muse Charm specs, price, and the catches, collected from Meta's own pages. | iqan-io |
+|  | [Muse Charm Open Research](#muse-charm-open-research) | Open hardware, bootloader, AVB, stock-recovery, DTB, and ARM64 QEMU Linux research for the Meta Muse Charm. | kuupper |
 
 ---
 
@@ -227,6 +240,18 @@ Apps for the Muse Charm.
 - **Repository:** https://github.com/frafrichile/muse-charm-spanish-flashcards
 - **What it is:** Spanish flashcards for the Muse Charm at 480x480: 10 levels and 132 cards from everyday basics to real conversation, one big tappable card at a time, tap to flip for the English meaning and a phonetic hint, tap the speaker to hear a recorded pronunciation clip. Any level is selectable at any time, nothing is locked. Tested on a real Charm; the recorded clips ship in the repo because device text-to-speech was silent on-device.
 
+### CharmTV
+
+- **Author:** sloanhawthorne
+- **Repository:** https://github.com/sloanhawthorne/CharmTV
+- **What it is:** Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and remote navigation — through a small Python bridge service on your home network, with an optional still capture of what the TV is showing.
+
+### Stuttering Support
+
+- **Author:** Full Steam Ahead 365
+- **Blog post:** https://fullsteamahead365.com/2026/12/14/stuttering-support-app-muse-charm/
+- **What it is:** A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse pacing at 60/80/100/120 per minute, a block breaker, a breath ramp, and a session log. No public repository — the blog post includes the prompt to build your own version with your Muse. A personal experiment, not medical treatment.
+
 ## Muse Charm Games
 
 Games for the Muse Charm.
@@ -272,6 +297,18 @@ Games for the Muse Charm.
 - **Author:** dlowaislop
 - **Repository:** https://github.com/dlowaislop/muse-charm-coin-flip
 - **What it is:** A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink sounds, haptics, and a heads/tails tally.
+
+### Muse Charm Games (auxiliary)
+
+- **Author:** auxiliary
+- **Repository:** https://github.com/auxiliary/muse-charm-games
+- **What it is:** Seven small retro-style games vibe-coded for the Muse Charm with Muse itself: basketball shooting, bug squish, falling blocks, galactic shooter, pixel driving, Scoundrel, and solitaire.
+
+### Muse Arcade
+
+- **Author:** BluNET Studio
+- **Website:** https://www.blunet.studio/arcade/
+- **What it is:** An arcade of 23 original reflex, timing, action, physics, and strategy games for the Muse Charm, installed as one Space from the BluNET Studio site; new games appear on the shelf automatically. No public repository — install from the website.
 
 ## Muse Charm App Development
 
@@ -328,6 +365,12 @@ Resources for building apps (Spaces) that fit and work on the Muse Charm.
 - **Repository:** https://github.com/DontFretBrett/meta-muse-charm-apps
 - **What it is:** Practical documentation from building and testing Spaces on a real retail Muse Charm: measured spec, design system, phone-handoff setup pattern, lessons learned, and example HTML apps.
 
+### Charm Polaroid
+
+- **Author:** Aaron Makelky ([X](https://x.com/theaaron))
+- **Repository:** https://github.com/a-makelky/charm-polaroid
+- **What it is:** Turn a Muse Charm photo, or any JPEG or PNG, into a Polaroid print PNG through a public, no-key MCP server, with a paste-in skill template and security notes.
+
 ## Others
 
 Related resources that do not fit the sections above, such as design guides, general guidelines, tips, and hardware SDKs.
@@ -337,6 +380,54 @@ Related resources that do not fit the sections above, such as design guides, gen
 - **Author:** Meta (facebookincubator)
 - **Repository:** https://github.com/facebookincubator/muse-gadget-sdk
 - **What it is:** Meta's official open-source SDK for building your own Muse gadget hardware (ESP32 and Linux). This is a hardware SDK, **not** a Muse Charm app or game, and it does not install apps on a retail Muse Charm.
+
+### PixelPlay
+
+- **Author:** sloanhawthorne
+- **Repository:** https://github.com/sloanhawthorne/PixelPlay
+- **What it is:** A method, not an app: Muse as a couch-friend hint-giver for TV games, watching through TV stills on a voice call while you play and giving just enough of a hint to nudge you in the right direction.
+
+### Muse Charm as Your Phone
+
+- **Author:** soothslayer
+- **Repository:** https://github.com/soothslayer/muse-charm-as-your-phone
+- **What it is:** A setup guide for using a Muse Charm as a voice-first front end to Muse, with a Mac mini at home doing the heavy lifting: texts via BlueBubbles, email briefings, web fallback via Chrome/CDP, and 1Password MCP login filling.
+
+### Muse Charm Mosaico
+
+- **Author:** samyeei
+- **Repository:** https://github.com/samyeei/Muse-charm-mosaico
+- **What it is:** An ESP-S31-Mosaico voice AI companion based on the Muse Gadget SDK: push-to-talk, Qwen text-to-speech, eight dynamic character modes, bilingual Chinese-English UI, and mobile Wi-Fi setup. DIY hardware, not a retail Charm app.
+
+### Muse Charm for Waveshare ESP32-S3-RLCD-4.2
+
+- **Author:** EazyLee30
+- **Repository:** https://github.com/EazyLee30/muse-charm
+- **What it is:** A Muse voice gadget port for the Waveshare ESP32-S3-RLCD-4.2 reflective LCD board, based on the Muse Gadget SDK. DIY hardware, not a retail Charm app.
+
+### musecharm (Windows)
+
+- **Author:** serrebidev
+- **Repository:** https://github.com/serrebidev/musecharm
+- **What it is:** A software Muse Charm for Windows: a Rust + wxWidgets gadget client for Muse.
+
+### OpenCharm
+
+- **Author:** alexsludds
+- **Repository:** https://github.com/alexsludds/opencharm
+- **What it is:** An open-source version of the Muse Charm built on a modified Android smartwatch. DIY hardware, not a retail Charm app.
+
+### Muse Charm Specs
+
+- **Author:** iqan-io
+- **Repository:** https://github.com/iqan-io/muse-charm-specs
+- **What it is:** Meta Muse Charm specs, price, and the catches, collected from Meta's own pages.
+
+### Muse Charm Open Research
+
+- **Author:** kuupper
+- **Repository:** https://github.com/kuupper/muse-charm-open-research
+- **What it is:** Open hardware, bootloader, AVB, stock-recovery, DTB, and ARM64 QEMU Linux research for the Meta Muse Charm.
 
 ## Submitting a resource
 
