@@ -2,13 +2,13 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**46 resources:** 22 apps · 7 games · 8 app-development resources · 9 others
+**48 resources:** 24 apps · 7 games · 8 app-development resources · 9 others
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
 ## Contents
 
-- [Muse Charm Apps](#muse-charm-apps) (22)
+- [Muse Charm Apps](#muse-charm-apps) (24)
 - [Muse Charm Games](#muse-charm-games) (7)
 - [Muse Charm App Development](#muse-charm-app-development) (8)
 - [Others](#others) (9)
@@ -42,6 +42,8 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 |  | [CharmTV](#charmtv) | Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and… | sloanhawthorne |
 |  | [Stuttering Support](#stuttering-support) | A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse… | Full Steam Ahead 365 |
 |  | [MTG Life Tracker](#mtg-life-tracker) | A Magic: The Gathering life tracker for the Muse Charm's round 480x480 screen: two players, life totals starting at 20, big tap buttons, and poison counters. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
+|  | [Charm Dice Roller](#charm-dice-roller) | A polyhedral dice roller for the Muse Charm's round 480x480 screen: a carousel of dice from d4 to d100, tap to roll one, or press and hold for a count slider and roll a whole handful at once. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
+|  | [Charm TV Remote](#charm-tv-remote) | A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
 
 ### Muse Charm Games
 
@@ -258,6 +260,18 @@ Apps for the Muse Charm.
 - **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
 - **Repository:** https://github.com/cwknight/mtg-life-tracker-charm
 - **What it is:** A Magic: The Gathering life tracker for the Muse Charm's round 480x480 screen: two players, life totals starting at 20, big tap buttons, and poison counters.
+
+### Charm Dice Roller
+
+- **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
+- **Repository:** https://github.com/cwknight/charm-dice-roller
+- **What it is:** A polyhedral dice roller for the Muse Charm's round 480x480 screen: a carousel of dice from d4 to d100, tap to roll one, or press and hold for a count slider and roll a whole handful at once.
+
+### Charm TV Remote
+
+- **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
+- **Repository:** https://github.com/cwknight/charm-tv-remote
+- **What it is:** A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge.
 
 ## Muse Charm Games
 
