@@ -2,13 +2,13 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**31 resources:** 18 apps · 5 games · 7 app-development resources · 1 other
+**32 resources:** 19 apps · 5 games · 7 app-development resources · 1 other
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
 ## Contents
 
-- [Muse Charm Apps](#muse-charm-apps) (18)
+- [Muse Charm Apps](#muse-charm-apps) (19)
 - [Muse Charm Games](#muse-charm-games) (5)
 - [Muse Charm App Development](#muse-charm-app-development) (7)
 - [Others](#others) (1)
@@ -38,6 +38,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/fc-cf.jpg" alt="FC-CF" height="48"> | [FC-CF](#fc-cf) | A Celsius/Fahrenheit converter Space built exclusively for the Muse Charm, verified on real Charm hardware | inuro ([X](https://x.com/inuro)) |
 | <img src="images/tz-zt.jpg" alt="TZ-ZT" height="48"> | [TZ-ZT](#tz-zt) | A timezone converter Space for the Muse Charm | inuro ([X](https://x.com/inuro)) |
 |  | [FORGE](#forge) | A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480 | Aaron Makelky ([X](https://x.com/theaaron)) |
+|  | [Spanish Flashcards for Muse Charm](#spanish-flashcards-for-muse-charm) | Spanish flashcards for the Muse Charm: 10 levels, 132 cards, recorded pronunciation audio, tested on a real Charm | Francisco Saravia (frafrichile) |
 
 ### Muse Charm Games
 
@@ -219,6 +220,12 @@ Apps for the Muse Charm.
 - **Author:** Aaron Makelky ([X](https://x.com/theaaron))
 - **Repository:** https://github.com/a-makelky/forge-charm
 - **What it is:** A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480.
+
+### Spanish Flashcards for Muse Charm
+
+- **Author:** Francisco Saravia (frafrichile)
+- **Repository:** https://github.com/frafrichile/muse-charm-spanish-flashcards
+- **What it is:** Spanish flashcards for the Muse Charm at 480x480: 10 levels and 132 cards from everyday basics to real conversation, one big tappable card at a time, tap to flip for the English meaning and a phonetic hint, tap the speaker to hear a recorded pronunciation clip. Any level is selectable at any time, nothing is locked. Tested on a real Charm; the recorded clips ship in the repo because device text-to-speech was silent on-device.
 
 ## Muse Charm Games
 
