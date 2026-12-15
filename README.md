@@ -43,13 +43,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 |  | [Stuttering Support](#stuttering-support) | A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse… | Full Steam Ahead 365 |
 |  | [Charm TV Remote](#charm-tv-remote) | A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
 
-#### Charm TV Remote
-
-- **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
-- **Repository:** https://github.com/cwknight/charm-tv-remote
-- **What it is:** A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge.
-
-## Muse Charm Games
+### Muse Charm Games
 
 | Preview | Project | What it is | Author |
 |---|---|---|---|
@@ -258,6 +252,12 @@ Apps for the Muse Charm.
 - **Author:** Full Steam Ahead 365
 - **Blog post:** https://fullsteamahead365.com/2026/12/14/stuttering-support-app-muse-charm/
 - **What it is:** A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse pacing at 60/80/100/120 per minute, a block breaker, a breath ramp, and a session log. No public repository — the blog post includes the prompt to build your own version with your Muse. A personal experiment, not medical treatment.
+
+### Charm TV Remote
+
+- **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
+- **Repository:** https://github.com/cwknight/charm-tv-remote
+- **What it is:** A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge.
 
 ## Muse Charm Games
 
