@@ -2,14 +2,14 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**52 resources:** 25 apps · 8 games · 9 app-development resources · 10 others
+**53 resources:** 25 apps · 9 games · 9 app-development resources · 10 others
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
 ## Contents
 
 - [Muse Charm Apps](#muse-charm-apps) (25)
-- [Muse Charm Games](#muse-charm-games) (8)
+- [Muse Charm Games](#muse-charm-games) (9)
 - [Muse Charm App Development](#muse-charm-app-development) (9)
 - [Others](#others) (10)
 - [Submitting a resource](#submitting-a-resource)
@@ -39,12 +39,12 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/tz-zt.jpg" alt="TZ-ZT" height="48"> | [TZ-ZT](#tz-zt) | A timezone converter Space for the Muse Charm | inuro ([X](https://x.com/inuro)) |
 |  | [FORGE](#forge) | A sensor-driven lifting companion app for the Muse Charm, single-file HTML at 480x480 | Aaron Makelky ([X](https://x.com/theaaron)) |
 |  | [Spanish Flashcards for Muse Charm](#spanish-flashcards-for-muse-charm) | Spanish flashcards for the Muse Charm: 10 levels, 132 cards, recorded pronunciation audio, tested on a real Charm | Francisco Saravia (frafrichile) |
-|  | [CharmTV](#charmtv) | Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and… | sloanhawthorne |
-|  | [Stuttering Support](#stuttering-support) | A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse… | Full Steam Ahead 365 |
-|  | [MTG Life Tracker](#mtg-life-tracker) | A Magic: The Gathering life tracker for the Muse Charm's round 480x480 screen: two players, life totals starting at 20, big tap buttons, and poison counters. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
-|  | [Charm Dice Roller](#charm-dice-roller) | A polyhedral dice roller for the Muse Charm's round 480x480 screen: a carousel of dice from d4 to d100, tap to roll one, or press and hold for a count slider and roll a whole handful at once. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
-|  | [Charm TV Remote](#charm-tv-remote) | A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
-|  | [Jiaobei Simulator](#jiaobei-simulator) | A jiaobei (moon blocks) divination simulator for the Muse Charm: state your name, address, and question,… | shengwenhou |
+| <img src="images/charmtv.jpg" alt="CharmTV" height="48"> | [CharmTV](#charmtv) | Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and… | sloanhawthorne |
+| <img src="images/stuttering-support.jpg" alt="Stuttering Support" height="48"> | [Stuttering Support](#stuttering-support) | A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse… | Full Steam Ahead 365 |
+| <img src="images/mtg-life-tracker.png" alt="MTG Life Tracker" height="48"> | [MTG Life Tracker](#mtg-life-tracker) | A Magic: The Gathering life tracker for the Muse Charm's round 480x480 screen: two players, life totals starting at 20, big tap buttons, and poison counters. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
+| <img src="images/charm-dice-roller.png" alt="Charm Dice Roller" height="48"> | [Charm Dice Roller](#charm-dice-roller) | A polyhedral dice roller for the Muse Charm's round 480x480 screen: a carousel of dice from d4 to d100, tap to roll one, or press and hold for a count slider and roll a whole handful at once. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
+| <img src="images/charm-tv-remote.png" alt="Charm TV Remote" height="48"> | [Charm TV Remote](#charm-tv-remote) | A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
+| <img src="images/jiaobei-simulator.png" alt="Jiaobei Simulator" height="48"> | [Jiaobei Simulator](#jiaobei-simulator) | A jiaobei (moon blocks) divination simulator for the Muse Charm: state your name, address, and question,… | shengwenhou |
 
 ### Muse Charm Games
 
@@ -55,9 +55,10 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/muse-charm-space-blasters-game.png" alt="Space Blasters for Muse Charm" height="48"> | [Space Blasters for Muse Charm](#space-blasters-for-muse-charm) | A Space Invaders-style arcade game for the Muse Charm at 480x480  | James Kiss ([Threads](https://www.threads.com/@juststart)) |
 | <img src="images/magic-8-ball.png" alt="Magic 8-Ball" height="48"> | [Magic 8-Ball](#magic-8-ball) | A Magic 8-Ball for the Muse Charm: shake or tap the ball for one of 38 playful answers | @thinkscientist and Scarlet (ashandscarlet) |
 |  | [Muse Charm Coin Flip](#muse-charm-coin-flip) | A coin flipper for the Muse Charm: pick a US or Canadian coin and shake to flip, with a 3D tumble animation, clink… | dlowaislop |
-|  | [Muse Charm Games (auxiliary)](#muse-charm-games-auxiliary) | Seven small retro-style games vibe-coded for the Muse Charm with Muse itself: basketball shooting, bug… | auxiliary |
-|  | [Muse Arcade](#muse-arcade) | An arcade of 23 original reflex, timing, action, physics, and strategy games for the Muse Charm, installed… | BluNET Studio |
-|  | [Doom for Muse Charm](#doom-for-muse-charm) | The original Doom engine (Chocolate Doom, compiled to WebAssembly) running id Software's shareware Episode… | Joshua Timothy ([Threads](https://www.threads.com/@_joshuatimothy), [X](https://x.com/_JoshuaTimothy)) |
+| <img src="images/muse-charm-games-auxiliary.png" alt="Muse Charm Games (auxiliary)" height="48"> | [Muse Charm Games (auxiliary)](#muse-charm-games-auxiliary) | Seven small retro-style games vibe-coded for the Muse Charm with Muse itself: basketball shooting, bug… | auxiliary |
+| <img src="images/muse-arcade.webp" alt="Muse Arcade" height="48"> | [Muse Arcade](#muse-arcade) | An arcade of 23 original reflex, timing, action, physics, and strategy games for the Muse Charm, installed… | BluNET Studio |
+| <img src="images/doom-for-muse-charm.png" alt="Doom for Muse Charm" height="48"> | [Doom for Muse Charm](#doom-for-muse-charm) | The original Doom engine (Chocolate Doom, compiled to WebAssembly) running id Software's shareware Episode… | Joshua Timothy ([Threads](https://www.threads.com/@_joshuatimothy), [X](https://x.com/_JoshuaTimothy)) |
+| <img src="images/2048-for-charm.png" alt="2048 for Charm" height="48"> | [2048 for Charm](#2048-for-charm) | The sliding-tile game 2048 for the Muse Charm: swipe anywhere to slide and merge, no buttons on the main screen, long-press for the menu, snappy 90ms animations, saved board and score. | Alex Brie ([Threads](https://www.threads.com/@alexbrie)) |
 
 ### Muse Charm App Development
 
@@ -78,12 +79,12 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | Preview | Project | What it is | Author |
 |---|---|---|---|
 |  | [Muse Gadget SDK](#muse-gadget-sdk) | Meta's official open-source SDK for building your own Muse gadget hardware (ESP32 and Linux). This is a hardware… | Meta (facebookincubator) |
-|  | [PixelPlay](#pixelplay) | A method, not an app: Muse as a couch-friend hint-giver for TV games, watching through TV stills on a… | sloanhawthorne |
+| <img src="images/pixelplay.jpg" alt="PixelPlay" height="48"> | [PixelPlay](#pixelplay) | A method, not an app: Muse as a couch-friend hint-giver for TV games, watching through TV stills on a… | sloanhawthorne |
 |  | [Muse Charm as Your Phone](#muse-charm-as-your-phone) | A setup guide for using a Muse Charm as a voice-first front end to Muse, with a Mac mini at home doing the… | soothslayer |
-|  | [Muse Charm Mosaico](#muse-charm-mosaico) | An ESP-S31-Mosaico voice AI companion based on the Muse Gadget SDK: push-to-talk, Qwen text-to-speech,… | samyeei |
-|  | [Muse Charm for Waveshare ESP32-S3-RLCD-4.2](#muse-charm-for-waveshare-esp32-s3-rlcd-4-2) | A Muse voice gadget port for the Waveshare ESP32-S3-RLCD-4.2 reflective LCD board, based on the Muse… | EazyLee30 |
+| <img src="images/muse-charm-mosaico.png" alt="Muse Charm Mosaico" height="48"> | [Muse Charm Mosaico](#muse-charm-mosaico) | An ESP-S31-Mosaico voice AI companion based on the Muse Gadget SDK: push-to-talk, Qwen text-to-speech,… | samyeei |
+| <img src="images/muse-charm-for-waveshare-esp32-s3-rlcd-4-2.png" alt="Muse Charm for Waveshare ESP32-S3-RLCD-4.2" height="48"> | [Muse Charm for Waveshare ESP32-S3-RLCD-4.2](#muse-charm-for-waveshare-esp32-s3-rlcd-4-2) | A Muse voice gadget port for the Waveshare ESP32-S3-RLCD-4.2 reflective LCD board, based on the Muse… | EazyLee30 |
 |  | [musecharm (Windows)](#musecharm-windows) | A software Muse Charm for Windows: a Rust + wxWidgets gadget client for Muse. | serrebidev |
-|  | [OpenCharm](#opencharm) | An open-source version of the Muse Charm built on a modified Android smartwatch. DIY hardware, not a… | alexsludds |
+| <img src="images/opencharm.jpg" alt="OpenCharm" height="48"> | [OpenCharm](#opencharm) | An open-source version of the Muse Charm built on a modified Android smartwatch. DIY hardware, not a… | alexsludds |
 |  | [Muse Charm Specs](#muse-charm-specs) | Meta Muse Charm specs, price, and the catches, collected from Meta's own pages. | iqan-io |
 |  | [Muse Charm Open Research](#muse-charm-open-research) | Open hardware, bootloader, AVB, stock-recovery, DTB, and ARM64 QEMU Linux research for the Meta Muse Charm. | kuupper |
 |  | [ESP32-S3 Muse Charm](#esp32-s3-muse-charm) | A DIY wearable AI voice assistant on a Waveshare ESP32-S3 touch LCD: press to talk, a home PC relay does… | devanboy |
@@ -253,11 +254,15 @@ Apps for the Muse Charm.
 - **Repository:** https://github.com/sloanhawthorne/CharmTV
 - **What it is:** Control your Apple TV from the Muse Charm — power, playback, volume, app launching, search typing, and remote navigation — through a small Python bridge service on your home network, with an optional still capture of what the TV is showing.
 
+<img src="images/charmtv.jpg" alt="CharmTV" height="120">
+
 ### Stuttering Support
 
 - **Author:** Full Steam Ahead 365
 - **Blog post:** https://fullsteamahead365.com/2026/12/14/stuttering-support-app-muse-charm/
 - **What it is:** A stuttering support app for the Muse Charm, built around one big button and a steady haptic pulse: pulse pacing at 60/80/100/120 per minute, a block breaker, a breath ramp, and a session log. No public repository — the blog post includes the prompt to build your own version with your Muse. A personal experiment, not medical treatment.
+
+<img src="images/stuttering-support.jpg" alt="Stuttering Support" height="120">
 
 ### MTG Life Tracker
 
@@ -265,11 +270,15 @@ Apps for the Muse Charm.
 - **Repository:** https://github.com/cwknight/mtg-life-tracker-charm
 - **What it is:** A Magic: The Gathering life tracker for the Muse Charm's round 480x480 screen: two players, life totals starting at 20, big tap buttons, and poison counters.
 
+<img src="images/mtg-life-tracker.png" alt="MTG Life Tracker" height="120">
+
 ### Charm Dice Roller
 
 - **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
 - **Repository:** https://github.com/cwknight/charm-dice-roller
 - **What it is:** A polyhedral dice roller for the Muse Charm's round 480x480 screen: a carousel of dice from d4 to d100, tap to roll one, or press and hold for a count slider and roll a whole handful at once.
+
+<img src="images/charm-dice-roller.png" alt="Charm Dice Roller" height="120">
 
 ### Charm TV Remote
 
@@ -277,11 +286,15 @@ Apps for the Muse Charm.
 - **Repository:** https://github.com/cwknight/charm-tv-remote
 - **What it is:** A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge.
 
+<img src="images/charm-tv-remote.png" alt="Charm TV Remote" height="120">
+
 ### Jiaobei Simulator
 
 - **Author:** shengwenhou
 - **Repository:** https://github.com/shengwenhou/jiaobei-simulator
 - **What it is:** A jiaobei (moon blocks) divination simulator for the Muse Charm: state your name, address, and question, then throw the blocks. Chinese-language PWA that also works offline.
+
+<img src="images/jiaobei-simulator.png" alt="Jiaobei Simulator" height="120">
 
 ## Muse Charm Games
 
@@ -335,17 +348,31 @@ Games for the Muse Charm.
 - **Repository:** https://github.com/auxiliary/muse-charm-games
 - **What it is:** Seven small retro-style games vibe-coded for the Muse Charm with Muse itself: basketball shooting, bug squish, falling blocks, galactic shooter, pixel driving, Scoundrel, and solitaire.
 
+<img src="images/muse-charm-games-auxiliary.png" alt="Muse Charm Games (auxiliary)" height="120">
+
 ### Muse Arcade
 
 - **Author:** BluNET Studio
 - **Website:** https://www.blunet.studio/arcade/
 - **What it is:** An arcade of 23 original reflex, timing, action, physics, and strategy games for the Muse Charm, installed as one Space from the BluNET Studio site; new games appear on the shelf automatically. No public repository — install from the website.
 
+<img src="images/muse-arcade.webp" alt="Muse Arcade" height="120">
+
 ### Doom for Muse Charm
 
 - **Author:** Joshua Timothy ([Threads](https://www.threads.com/@_joshuatimothy), [X](https://x.com/_JoshuaTimothy))
 - **Repository:** https://github.com/jdtimothy/doom-muse-charm-demo
 - **What it is:** The original Doom engine (Chocolate Doom, compiled to WebAssembly) running id Software's shareware Episode 1 on the Muse Charm's 480x480 screen, with on-screen touch controls.
+
+<img src="images/doom-for-muse-charm.png" alt="Doom for Muse Charm" height="120">
+
+### 2048 for Charm
+
+- **Author:** Alex Brie ([Threads](https://www.threads.com/@alexbrie))
+- **Repository:** https://github.com/alexbrie/2048-for-charm
+- **What it is:** The sliding-tile game 2048 for the Muse Charm's 480x480 screen: swipe anywhere to slide and merge tiles, no buttons on the main screen, press and hold for the New game menu, distinct colors for every tile value, snappy 90ms animations, and a saved board, score and best score between opens.
+
+<img src="images/2048-for-charm.png" alt="2048 for Charm" height="120">
 
 ## Muse Charm App Development
 
@@ -430,6 +457,8 @@ Related resources that do not fit the sections above, such as design guides, gen
 - **Repository:** https://github.com/sloanhawthorne/PixelPlay
 - **What it is:** A method, not an app: Muse as a couch-friend hint-giver for TV games, watching through TV stills on a voice call while you play and giving just enough of a hint to nudge you in the right direction.
 
+<img src="images/pixelplay.jpg" alt="PixelPlay" height="120">
+
 ### Muse Charm as Your Phone
 
 - **Author:** soothslayer
@@ -442,11 +471,15 @@ Related resources that do not fit the sections above, such as design guides, gen
 - **Repository:** https://github.com/samyeei/Muse-charm-mosaico
 - **What it is:** An ESP-S31-Mosaico voice AI companion based on the Muse Gadget SDK: push-to-talk, Qwen text-to-speech, eight dynamic character modes, bilingual Chinese-English UI, and mobile Wi-Fi setup. DIY hardware, not a retail Charm app.
 
+<img src="images/muse-charm-mosaico.png" alt="Muse Charm Mosaico" height="120">
+
 ### Muse Charm for Waveshare ESP32-S3-RLCD-4.2
 
 - **Author:** EazyLee30
 - **Repository:** https://github.com/EazyLee30/muse-charm
 - **What it is:** A Muse voice gadget port for the Waveshare ESP32-S3-RLCD-4.2 reflective LCD board, based on the Muse Gadget SDK. DIY hardware, not a retail Charm app.
+
+<img src="images/muse-charm-for-waveshare-esp32-s3-rlcd-4-2.png" alt="Muse Charm for Waveshare ESP32-S3-RLCD-4.2" height="120">
 
 ### musecharm (Windows)
 
@@ -459,6 +492,8 @@ Related resources that do not fit the sections above, such as design guides, gen
 - **Author:** alexsludds
 - **Repository:** https://github.com/alexsludds/opencharm
 - **What it is:** An open-source version of the Muse Charm built on a modified Android smartwatch. DIY hardware, not a retail Charm app.
+
+<img src="images/opencharm.jpg" alt="OpenCharm" height="120">
 
 ### Muse Charm Specs
 
