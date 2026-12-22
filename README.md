@@ -2,13 +2,13 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**54 resources:** 25 apps · 10 games · 9 app-development resources · 10 others
+**55 resources:** 26 apps · 10 games · 9 app-development resources · 10 others
 
 **AI agents: read [`AGENTS.md`](AGENTS.md) first.** It tells you how to pick the right section below, follow the listed repo URL, and then follow that repo's own instructions. Never guess a repo URL or invent an entry that is not listed here.
 
 ## Contents
 
-- [Muse Charm Apps](#muse-charm-apps) (25)
+- [Muse Charm Apps](#muse-charm-apps) (26)
 - [Muse Charm Games](#muse-charm-games) (10)
 - [Muse Charm App Development](#muse-charm-app-development) (9)
 - [Others](#others) (10)
@@ -44,6 +44,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/mtg-life-tracker.png" alt="MTG Life Tracker" height="48"> | [MTG Life Tracker](#mtg-life-tracker) | A Magic: The Gathering life tracker for the Muse Charm's round 480x480 screen: two players, life totals starting at 20, big tap buttons, and poison counters. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
 | <img src="images/charm-dice-roller.png" alt="Charm Dice Roller" height="48"> | [Charm Dice Roller](#charm-dice-roller) | A polyhedral dice roller for the Muse Charm's round 480x480 screen: a carousel of dice from d4 to d100, tap to roll one, or press and hold for a count slider and roll a whole handful at once. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
 | <img src="images/charm-tv-remote.png" alt="Charm TV Remote" height="48"> | [Charm TV Remote](#charm-tv-remote) | A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge. | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
+| <img src="images/park-companion.png" alt="Park Companion" height="48"> | [Park Companion](#park-companion) | A generalized theme park companion for the Muse Charm: nine parks across Universal Orlando, Disneyland, and Walt Disney World,… | Chris Knight ([Threads](https://www.threads.net/@cwknight)) |
 | <img src="images/jiaobei-simulator.png" alt="Jiaobei Simulator" height="48"> | [Jiaobei Simulator](#jiaobei-simulator) | A jiaobei (moon blocks) divination simulator for the Muse Charm: state your name, address, and question,… | shengwenhou |
 
 ### Muse Charm Games
@@ -288,6 +289,14 @@ Apps for the Muse Charm.
 - **What it is:** A simplified TV remote for the Muse Charm's round 480x480 screen, with an app carousel, a D-pad with select, and a power toggle, driving an LG webOS TV over SSAP via a small Python bridge.
 
 <img src="images/charm-tv-remote.png" alt="Charm TV Remote" height="120">
+
+### Park Companion
+
+- **Author:** Chris Knight ([Threads](https://www.threads.net/@cwknight))
+- **Repository:** https://github.com/cwknight/park-companion-charm
+- **What it is:** A generalized theme park companion for the Muse Charm, phone, and home-screen widget: nine parks across Universal Orlando, Disneyland, and Walt Disney World, with live wait times and park hours from ThemeParks.wiki, official park maps, pins, and a Charm view with a sun-wash day-progress background and eight-button edge navigation.
+
+<img src="images/park-companion.png" alt="Park Companion" height="120">
 
 ### Jiaobei Simulator
 
