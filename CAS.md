@@ -1,5 +1,7 @@
 # CAS — Charm App Store
 
+<img src="images/cas-charm-app-store.png" alt="CAS — Charm App Store: home, Apps list, and a game detail page">
+
 CAS is a Muse Space for the Muse Charm that works like an app store for this index. It reads the [Muse Charm Resources](README.md) list directly from GitHub, shows the apps and games with their preview images and descriptions, and runs the ones that are single-file (or multi-page) HTML right there on the Charm, full-screen, with their saved state kept between runs. Entries that need their own install, a bridge, or hardware are marked as such, with a link to their repository.
 
 CAS updates itself: when a new app or game is merged into this repository, it shows up in CAS automatically. There is nothing to reinstall.

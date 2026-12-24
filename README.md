@@ -22,7 +22,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 
 | Preview | Project | What it is | Author |
 |---|---|---|---|
-|  | [CAS — Charm App Store](#cas--charm-app-store) | An app store for the Muse Charm that reads this index from GitHub and runs its apps and games full-screen on the Charm, updating itself as new entries land… | Alex Brie ([Threads](https://www.threads.net/@alexbrie)) |
+| <img src="images/cas-charm-app-store.png" alt="CAS — Charm App Store" height="48"> | [CAS — Charm App Store](#cas--charm-app-store) | An app store for the Muse Charm that reads this index from GitHub and runs its apps and games full-screen on the Charm, updating itself as new entries land… | Alex Brie ([Threads](https://www.threads.net/@alexbrie)) |
 | <img src="images/muse-charm-language-learning-app.png" alt="Muse Charm Language Learning App" height="48"> | [Muse Charm Language Learning App](#muse-charm-language-learning-app) | A Duolingo-like language learning app template for the Muse Charm, at 480x480, with grammar-first lessons, quizzes,… | Alex Brie ([Threads](https://www.threads.net/@alexbrie)) |
 | <img src="images/muse-charm-particle-zen.png" alt="Charming Particles" height="48"> | [Charming Particles](#charming-particles) | A particle simulator for the Muse Charm with a Zen breathing mode  | Alex Brie ([Threads](https://www.threads.net/@alexbrie)) |
 | <img src="images/muse-charm-reading-focus-timer.png" alt="Reading Focus Timer for Muse Charm" height="48"> | [Reading Focus Timer for Muse Charm](#reading-focus-timer-for-muse-charm) | A quiet 10/20/30/45-minute reading focus timer for the Muse Charm, with a sage progress ring and a progress border… | James Kiss ([Threads](https://www.threads.com/@juststart)) |
@@ -104,7 +104,10 @@ Apps for the Muse Charm.
 
 - **Author:** Alex Brie ([Threads](https://www.threads.net/@alexbrie))
 - **Install:** [CAS.md](CAS.md) — clear, simple instructions; your Muse builds it for you from one message
+- **Announcement:** [Alex Brie's Threads post](https://www.threads.com/@alexbrie/post/DhT55hPjjFT)
 - **What it is:** An app store for the Muse Charm that reads this index directly from GitHub: browse the apps and games with previews and descriptions, and run the single-file and multi-page HTML ones full-screen on the Charm with saved state. It updates itself, so new entries merged here appear in CAS automatically. Install it by asking your Muse to build it — one message, instructions in CAS.md.
+
+<img src="images/cas-charm-app-store.png" alt="CAS — Charm App Store" height="120">
 
 ### Muse Charm Language Learning App
 
