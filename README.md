@@ -2,7 +2,7 @@
 
 A curated list of GitHub repositories for the **Muse Charm**, for humans to browse and, more importantly, for Muse agents and other AI agents to use when they need to find a Charm resource.
 
-**56 resources:** 27 apps · 10 games · 9 app-development resources · 10 others
+**57 resources:** 27 apps · 11 games · 9 app-development resources · 10 others
 
 **Want to browse and run these on your Charm? Install [CAS, the Charm App Store](CAS.md)** — one message to your Muse, and it keeps itself up to date with this list.
 
@@ -11,7 +11,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 ## Contents
 
 - [Muse Charm Apps](#muse-charm-apps) (27)
-- [Muse Charm Games](#muse-charm-games) (10)
+- [Muse Charm Games](#muse-charm-games) (11)
 - [Muse Charm App Development](#muse-charm-app-development) (9)
 - [Others](#others) (10)
 - [Submitting a resource](#submitting-a-resource)
@@ -64,6 +64,7 @@ A curated list of GitHub repositories for the **Muse Charm**, for humans to brow
 | <img src="images/doom-for-muse-charm.png" alt="Doom for Muse Charm" height="48"> | [Doom for Muse Charm](#doom-for-muse-charm) | The original Doom engine (Chocolate Doom, compiled to WebAssembly) running id Software's shareware Episode… | Joshua Timothy ([Threads](https://www.threads.com/@_joshuatimothy), [X](https://x.com/_JoshuaTimothy)) |
 | <img src="images/2048-for-charm.png" alt="2048 for Charm" height="48"> | [2048 for Charm](#2048-for-charm) | The sliding-tile game 2048 for the Muse Charm: swipe anywhere to slide and merge, no buttons on the main screen, long-press for the menu, snappy 90ms animations, saved board and score. | Alex Brie ([Threads](https://www.threads.com/@alexbrie)) |
 | <img src="images/bridge-forces-charm.png" alt="Bridge Forces for Charm" height="48"> | [Bridge Forces for Charm](#bridge-forces-for-charm) | An endless 3D math-gate runner for the Muse Charm at 480x480 — slide your squad choosing between math gates and weapons, dodge bombs, boss every 500m | Alex Brie ([Threads](https://www.threads.com/@alexbrie)) |
+|  | [TamaEmu for Muse Charm](#tamaemu-for-muse-charm) | A Tamagotchi emulator shell Space for the Muse Charm (480x480), bring your own ROM and emulator core… | jonathancruzate |
 
 ### Muse Charm App Development
 
@@ -403,6 +404,12 @@ Games for the Muse Charm.
 - **What it is:** An endless 3D math-gate runner for the Muse Charm at 480x480 — slide your squad left and right choosing between neutral math gates and weapons, dodge barriers and incoming bombs, and shoot down the horde and a boss every 500m, through six rotating landscapes. Installable as a Muse Space on your own Charm.
 
 <img src="images/bridge-forces-charm.png" alt="Bridge Forces for Charm" height="120">
+
+### TamaEmu for Muse Charm
+
+- **Author:** jonathancruzate
+- **Repository:** https://github.com/jonathancruzate/tamaemu-for-muse-charm
+- **What it is:** A Tamagotchi emulator shell as a Muse Space for the Muse Charm at 480x480: a square game screen in a selectable border with hint-arc A/B/C controls, vibration, and long-press shortcuts. Bring your own ROM and emulator core — neither is bundled, for licensing reasons; the repo documents how to vendor the GPL-3.0 TamaEmu core and load your own ROM dump through Muse.
 
 ## Muse Charm App Development
 
